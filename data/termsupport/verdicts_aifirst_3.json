@@ -1,0 +1,304 @@
+{
+  "batch": 3,
+  "items": [
+    {
+      "publication_number": "US-12485581-B2",
+      "title": "Tile saw with adjustable fence and methods",
+      "broadest_claim": 1,
+      "terms": ["fence", "engagement surface", "work surface", "cutting blade", "angular orientation"],
+      "verdict": "all_supported",
+      "note": "'work surface' anchored by 'planar surface' of the table; 'angular orientation ... same in both positions' anchored by engagement surface being 'perpendicular, or substantially perpendicular' to the planar top surface in both positions."
+    },
+    {
+      "publication_number": "US-12374932-B2",
+      "title": "Method for detecting foreign material, and device and system therefor",
+      "broadest_claim": 1,
+      "terms": ["FOD status packet", "reference peak frequency", "mode field", "signal strength indicator", "transmission coil"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12554160-B2",
+      "title": "Treatment liquid ejection method and apparatus",
+      "broadest_claim": 1,
+      "terms": ["nozzle-specific characteristic information", "recipe information", "print file information", "test image information", "head unit"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12327503-B2",
+      "title": "Display device with crack detection circuitry and manufacturing method thereof",
+      "broadest_claim": 1,
+      "terms": ["crack detecting line", "bendable area", "test voltage pad", "pad portion", "data line"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12517598-B2",
+      "title": "Input device",
+      "broadest_claim": 1,
+      "terms": ["obstruction member", "motion changing arrangement", "selector", "activation element", "depressed position"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12513288-B2",
+      "title": "Image or video coding based on quantization parameter information for palette coding or transform unit",
+      "broadest_claim": 2,
+      "terms": ["palette coding mode", "chroma quantization parameter offset list", "escape coded sample", "quantized escape value", "prediction mode information"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12354254-B2",
+      "title": "Low contrast non-referential defect detection",
+      "broadest_claim": 1,
+      "terms": ["binary slice", "statistical contrast properties", "contrast profile", "machine learning network", "segment"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12534257-B2",
+      "title": "Process for changing a unit on a packaging line",
+      "broadest_claim": 1,
+      "terms": ["assembly position", "data connection", "power connection", "aggregate", "packaging line"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12523618-B2",
+      "title": "Inspection system",
+      "broadest_claim": 1,
+      "terms": ["tester-side interface", "tester moving mechanism", "tester space", "second frame", "height direction"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12413831-B2",
+      "title": "Information processing apparatus, information processing method, and information processing program",
+      "broadest_claim": 8,
+      "terms": ["status information", "new content generation-use information", "control-use information", "degree of similarity", "content purchase rate threshold"],
+      "verdict": "all_supported",
+      "note": "'content purchase rate threshold' anchored by spec 'set a purchase rate threshold and determine existing content with a purchase rate equal to or higher than the threshold'."
+    },
+    {
+      "publication_number": "US-12367048-B2",
+      "title": "Method for loading multiple neural network models and electronic device",
+      "broadest_claim": 1,
+      "terms": ["binary model file", "basic model", "differences file", "neural network accelerator", "difference calculation"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12447949-B2",
+      "title": "Driving support device, method, storage medium, and vehicle",
+      "broadest_claim": 4,
+      "terms": ["sensitivity index value", "driving support method", "driving operation content", "lateral direction", "sense of the driver"],
+      "verdict": "all_supported",
+      "note": "'sense of the driver regarding ...' anchored by extensive spec use of 'driver's sense' (speed sense, senses m and n for distance)."
+    },
+    {
+      "publication_number": "US-12327617-B2",
+      "title": "Hybrid machine learning methods of training and using models to predict formulation properties",
+      "broadest_claim": 1,
+      "terms": ["polyurethane specific descriptor", "feature selection", "hydroxyl number", "isocyanate index", "primary hydroxyl content"],
+      "verdict": "all_supported",
+      "note": "'primary hydroxyl content of polyols' anchored by 'weight averaged primary OH content'."
+    },
+    {
+      "publication_number": "US-12435926-B2",
+      "title": "Multi-half pipe heat exchange system for electric arc, metallurgical or refining furnaces",
+      "broadest_claim": 1,
+      "terms": ["mounting surface", "fluid conduit", "intermediate portion", "mounting end", "angularly coupled"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12477485-B2",
+      "title": "Synchronization signal block (SSB) in full-duplex",
+      "broadest_claim": 1,
+      "terms": ["synchronization signal block", "SSB transmission schedule", "full-duplex slot", "frequency portion", "subcarrier"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12425128-B2",
+      "title": "High-immunity wireless communication for battery management systems",
+      "broadest_claim": 13,
+      "terms": ["wireless cell node", "network manager", "noise immunity operating mode", "lengthening factor", "battery management system controller"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12451232-B2",
+      "title": "Systems and methods for monitoring compliance with recovery goals",
+      "broadest_claim": 1,
+      "terms": ["recovery plan", "approved meeting", "mobile device", "reward", "proximate"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12499244-B1",
+      "title": "Parameterized key size for CSP address table mapping in secure microcontroller with unified RRAM",
+      "broadest_claim": 1,
+      "terms": ["two-terminal non-volatile memory", "security parameter", "configuration dataset", "memory address mapping", "access control"],
+      "verdict": "all_supported",
+      "note": "'memory address mapping that defines a location of the security parameter' anchored by spec 'relative memory mapping table ... obtain a location of the data parameter' and 'address mapping'."
+    },
+    {
+      "publication_number": "US-12319271-B2",
+      "title": "Road surface condition guided decision making and prediction",
+      "broadest_claim": 9,
+      "terms": ["surface property feedback", "vehicle behavior feedback", "shared dynamic surface map", "surface classification", "threshold similarity"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12393548-B2",
+      "title": "Flexible remote direct memory access",
+      "broadest_claim": 19,
+      "terms": ["translation memory", "RDMA packet", "control information", "network interface", "integrated circuit"],
+      "verdict": "all_supported",
+      "note": "'translation memory ... to generate control information' anchored by 'translation tables ... implemented with memory technology' that store control information."
+    },
+    {
+      "publication_number": "US-12520505-B2",
+      "title": "Semiconductor devices and preparation methods therefor",
+      "broadest_claim": 9,
+      "terms": ["local word line decoder", "local bit line decoder", "array block", "top-down projection", "vertically stacked"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12318887-B2",
+      "title": "Workpiece holding assembly for a grinding machine and grinding methods",
+      "broadest_claim": 1,
+      "terms": ["magnetic chuck", "workrest", "reversible chuck drive", "outer circumferential surface", "grinding wheel rotation direction"],
+      "verdict": "all_supported",
+      "note": "'reversible chuck drive' anchored by spec: chuck drive 'set to rotate ... in a direction dependent on the subsequent grinding operation' and 'reversing the direction of rotation of the chuck'."
+    },
+    {
+      "publication_number": "US-12532650-B2",
+      "title": "Display substrate, display device, and detection method for crack in encapsulation structure",
+      "broadest_claim": 17,
+      "terms": ["crack stopper", "crack detection structure", "encapsulation structure", "reference reflectivity", "reference resistance"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12321908-B2",
+      "title": "Systems and methods for creating dynamic sessions for mobile application integration",
+      "broadest_claim": 9,
+      "terms": ["browser object", "authentication session token", "web application", "authentication credentials", "transaction request"],
+      "verdict": "unclear",
+      "unclear_term": "web application",
+      "note": "Claim: credentials retrieved 'from a web application running on the computing device ... different from the mobile application.' The spec never uses 'web application' (0 occurrences); the disclosed on-device credential source is a NATIVE 'payment application' (82 occurrences). The role (separate on-device app tied to a web hosting server / service provider, accessed via OS API/shared preferences) is described, but the 'web' characterization has no clear anchor. Genuine terminology gap; flagged conservative-unclear rather than firm defect."
+    },
+    {
+      "publication_number": "US-12552199-B2",
+      "title": "Wheel connecting structure and baby carrier",
+      "broadest_claim": 1,
+      "terms": ["anti-swing member", "positioning member", "abutting portion", "mounting groove", "mounting cavity"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12566728-B2",
+      "title": "Data remediation using an evolving model",
+      "broadest_claim": 18,
+      "terms": ["stale files", "classification model", "evolved classification model", "content management repository", "official record"],
+      "verdict": "all_supported",
+      "note": "'official record' anchored by spec 'placed in a managed storage environment (e.g., an \"official\" record)'."
+    },
+    {
+      "publication_number": "US-12393159-B2",
+      "title": "Image forming apparatus having separation gear train, fixing gear train and adjusting gear train operated by a common motor",
+      "broadest_claim": 14,
+      "terms": ["separation gear train", "fixing gear train", "adjusting gear train", "separation cam", "nip pressure"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12367846-B1",
+      "title": "Pixel layout for lenticular autostereoscopic display",
+      "broadest_claim": 1,
+      "terms": ["lenticular array", "light field image", "sub-pixel", "longitudinal axis", "drive signal"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12451216-B2",
+      "title": "Recursive transformers for AI-based protein-protein interaction and drug design",
+      "broadest_claim": 1,
+      "terms": ["protein-protein complex", "constituent target complex", "recursion", "candidate protein", "synthesizing"],
+      "verdict": "all_supported",
+      "note": "'candidate protein' anchored by 'generated/output protein'; 'synthesizing a constituent protein' anchored by abstract disclosure of 'design and manufacturing of effective synthetic biologic drugs, monoclonal antibody (mAb) drug ...' (the detailed description is computational-only, but the abstract is part of the specification and supports manufacturing/synthesizing the designed protein)."
+    },
+    {
+      "publication_number": "US-12447867-B2",
+      "title": "Method, apparatus, device, and system for processing asynchronous motor, and transportation means",
+      "broadest_claim": 1,
+      "terms": ["stator winding", "indication trigger information", "heat exchanger", "U1-U2 coil", "three-phase current"],
+      "verdict": "all_supported",
+      "note": "'U1-U2 coil' anchored by spec 'three coils U1-U2, V1-V2, and W1-W2'."
+    },
+    {
+      "publication_number": "US-12373619-B2",
+      "title": "Shoe designing support device that estimates impression index",
+      "broadest_claim": 9,
+      "terms": ["design element index", "impression index", "target segment", "impression estimation model", "tiptoe elevation angle"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12431769-B2",
+      "title": "Control device for rotary electric machine unit",
+      "broadest_claim": 1,
+      "terms": ["air density", "dielectric breakdown", "insulation determination unit", "oil supply unit", "drive instruction unit"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12598767-B2",
+      "title": "Dielectric layers for semiconductor devices and methods of forming the same",
+      "broadest_claim": 8,
+      "terms": ["nitridation treatment", "treated region", "etch stop layer", "conductive structure", "dielectric layer"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12607750-B2",
+      "title": "Sensor steering for multi-directional long-range perception",
+      "broadest_claim": 1,
+      "terms": ["point of interest", "deadline", "sector", "lidar unit", "scanning region"],
+      "verdict": "all_supported",
+      "note": "'respective deadline' anchored by spec 'earliest deadline first (EDF)' scheduling and priority scores tied to reaction time / amount of time before a POI must be scanned."
+    },
+    {
+      "publication_number": "US-12532465-B2",
+      "title": "Three-dimensional (3D) semiconductor memory device including a separation structure",
+      "broadest_claim": 1,
+      "terms": ["separation structure", "vertical channel structure", "stack structure", "common source region", "conductive contact"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12326381-B2",
+      "title": "Methods, systems, and mediums for gas monitoring and assessment based on internet of things",
+      "broadest_claim": 1,
+      "terms": ["smart gas indoor device object platform", "diffusion trend data", "recommended monitoring site", "risk assessment model (graph neural network)", "mandatory turn-on site"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12361150-B2",
+      "title": "Data processing method and apparatus based on blockchain network",
+      "broadest_claim": 1,
+      "terms": ["holder node", "consensus node", "claim data", "identity presentation data", "visible node identification"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12318810-B2",
+      "title": "Method for treating the surface of metal foils with UV-cured protective varnish",
+      "broadest_claim": 1,
+      "terms": ["atmospheric plasma", "surface free energy", "plasma nozzle", "photo-initiator", "plasma generator"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12318926-B2",
+      "title": "Pick-and-place system and method for transferring and installing a contoured composite structure",
+      "broadest_claim": 1,
+      "terms": ["contoured composite structure", "mandrel", "end effector assembly", "load balancer assembly", "gantry assembly"],
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12557497-B2",
+      "title": "Display panel and display apparatus",
+      "broadest_claim": 1,
+      "terms": ["fanout region", "bending region", "organic composite insulation layer", "power supply pin terminal", "orthographic projection"],
+      "verdict": "all_supported"
+    }
+  ],
+  "tallies": {
+    "all_supported": 39,
+    "term_unsupported": 0,
+    "unclear": 1,
+    "total": 40
+  }
+}

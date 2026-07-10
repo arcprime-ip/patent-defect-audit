@@ -1,0 +1,24 @@
+{
+  "standard": "BMC Resources v. Paymentech, 498 F.3d 1373 (Fed. Cir. 2007); Akamai v. Limelight, 797 F.3d 1020 (Fed. Cir. 2015) (en banc). Conservative: flag only clear, high-severity multi-actor claims.",
+  "adjudicator": "claude-opus-4-8, one pass per 100-claim chunk, blind to other chunks",
+  "sample": "500 independent method claims, pseudo-random (FARM_FINGERPRINT residues 0-4 of 470, first 100 per residue by publication number); claim texts in chunk_0..4.json",
+  "clear": [
+    {"publication_number": "US-12393942-B2", "claim_num": 15, "chunk": 1, "note": "four-actor payment protocol: content-provider system, UE, payment system, mobile device"},
+    {"publication_number": "US-12370293-B2", "claim_num": 1, "chunk": 2, "note": "user measures and communicates; system provider matches and replies"},
+    {"publication_number": "US-12326346-B2", "claim_num": null, "chunk": 3, "note": "central collector vs vehicle-mounted processors perform split steps"},
+    {"publication_number": "US-12381721-B2", "claim_num": null, "chunk": 3, "note": "quantum key device + first client device + second client device each perform steps"},
+    {"publication_number": "US-12383204-B2", "claim_num": null, "chunk": 3, "note": "point-of-care processor vs cloud-based services split"},
+    {"publication_number": "US-12388792-B2", "claim_num": 6, "chunk": 4, "note": "first SEPP, second SEPP, and NF device each perform claimed steps"},
+    {"publication_number": "US-12395652-B2", "claim_num": 19, "chunk": 4, "note": "encoding system and decoding system each perform claimed steps"},
+    {"publication_number": "US-12328163-B2", "claim_num": 5, "chunk": 4, "note": "antenna array side, sensors, and remote server split steps"}
+  ],
+  "possible": [
+    {"publication_number": "US-12395343-B2", "chunk": 0}, {"publication_number": "US-12334748-B2", "chunk": 0},
+    {"publication_number": "US-12401537-B2", "chunk": 0}, {"publication_number": "US-12332821-B2", "chunk": 0},
+    {"publication_number": "US-12332480-B2", "chunk": 0}, {"publication_number": "US-12361814-B2", "chunk": 1},
+    {"publication_number": "US-12368659-B2", "chunk": 1}, {"publication_number": "US-12346758-B2", "chunk": 2},
+    {"publication_number": "US-12393864-B2", "chunk": 2}, {"publication_number": "US-12333598-B2", "chunk": 3},
+    {"publication_number": "US-12341750-B2", "chunk": 4}, {"publication_number": "US-12356109-B2", "chunk": 4}
+  ],
+  "tallies": {"n": 500, "clear": 8, "possible": 12, "no": 480}
+}

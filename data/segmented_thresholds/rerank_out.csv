@@ -1,0 +1,44 @@
+company,sector,n,pct_defect_flags,flag_rate_flat311,flag_rate_cpc_p90,flag_rate_cpc_p95,flag_rate_industry_p90,flag_rate_industry_p95
+Nvidia,Semiconductors/Hardware,608,0.45,1.44,0.94,0.45,1.6,0.61
+Meta,Software/Internet,365,0.46,1.56,1.01,0.46,0.46,0.46
+Qualcomm,Semiconductors/Hardware,3441,0.16,1.47,1.5,0.57,2.02,0.77
+Ford,Automotive,759,1.16,2.35,2.08,1.42,4.45,2.08
+SK Hynix,Semiconductors/Hardware,787,0.38,1.65,2.29,0.89,2.03,0.76
+Intel,Semiconductors/Hardware,1764,0.2,2.35,2.75,0.88,2.69,1.05
+Micron,Semiconductors/Hardware,1216,0.29,2.35,3.0,1.36,3.09,1.36
+Cisco,Telecom/Networking,898,0.25,3.37,3.03,0.92,4.7,2.25
+Texas Instruments,Semiconductors/Hardware,655,2.19,4.02,3.87,2.34,4.17,2.8
+Boston Scientific,Medical Devices,337,2.68,6.24,3.87,3.57,4.76,3.57
+Apple,Software/Internet,2154,0.22,4.58,4.12,1.89,2.54,0.96
+TSMC,Semiconductors/Hardware,3291,1.24,2.73,4.31,2.27,2.97,1.94
+Payments processor,Fintech/Financial,156,0.76,12.94,4.61,2.68,0.76,0.76
+Amazon,Software/Internet,1158,0.6,6.64,4.75,2.15,2.85,1.29
+Medical device giant,Medical Devices,317,1.61,9.5,4.76,3.19,6.97,3.19
+Applied Materials,Semiconductors/Hardware,625,0.78,3.5,4.94,2.22,4.3,2.54
+Sony,Consumer Electronics,1431,0.67,4.72,5.21,2.77,4.23,2.84
+Samsung,Semiconductors/Hardware,8697,0.18,5.24,6.5,2.81,5.92,3.03
+Consumer bank,Fintech/Financial,828,0.48,12.8,6.64,3.5,0.96,0.72
+Korean automaker,Automotive,1817,0.24,6.9,6.95,2.94,10.59,5.47
+Microsoft,Software/Internet,1514,0.8,9.06,7.41,3.24,4.04,1.79
+Enterprise computing giant,Software/Internet,2132,0.95,10.52,8.17,3.76,5.03,2.54
+Social media company,Software/Internet,497,1.17,11.23,8.21,3.99,5.6,2.58
+Orthopedic device maker,Medical Devices,201,5.9,10.38,8.39,7.39,9.38,7.39
+Consumer electronics giant,Consumer Electronics,3560,1.61,8.55,8.89,4.73,8.07,5.4
+Network equipment maker,Telecom/Networking,606,0.35,8.93,8.93,3.82,11.08,6.62
+Google,Software/Internet,1476,0.59,10.48,8.99,4.18,4.52,1.95
+Enterprise software maker,Software/Internet,415,0.62,13.39,9.05,3.99,5.68,2.07
+Telecom conglomerate,Telecom/Networking,2932,0.26,9.06,9.3,3.47,11.21,6.43
+Surgical robotics maker,Medical Devices,258,6.84,10.33,9.55,7.62,9.55,7.62
+Auto supplier,Automotive,889,0.75,13.57,11.89,5.7,19.65,10.99
+Japanese electronics maker,Consumer Electronics,1150,0.52,11.74,12.0,6.17,10.87,7.91
+Imaging conglomerate,Consumer Electronics,2617,0.3,12.83,12.26,6.49,12.11,7.29
+Network infrastructure maker,Telecom/Networking,1006,0.36,12.39,12.29,7.52,14.67,9.21
+Global automaker,Automotive,912,0.82,13.1,12.99,5.64,19.24,10.03
+Global automaker,Automotive,818,3.16,13.43,13.18,8.17,18.07,12.21
+Telecom equipment maker,Telecom/Networking,1257,11.07,14.01,14.33,12.42,15.53,13.22
+Global automaker,Automotive,2313,0.6,14.31,14.65,6.74,20.06,11.8
+Enterprise software giant,Software/Internet,575,0.76,19.54,16.76,7.02,11.72,5.28
+Payments network,Fintech/Financial,146,3.9,31.3,17.6,10.75,10.75,6.64
+Global payments network,Fintech/Financial,185,1.39,35.98,18.69,10.58,6.8,4.09
+Wall Street bank,Fintech/Financial,223,0.22,27.13,19.5,10.09,3.81,1.57
+Major U.S. bank,Fintech/Financial,678,0.07,34.58,26.91,14.08,3.17,1.4

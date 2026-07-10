@@ -1,0 +1,33 @@
+{
+  "screen": {
+    "design": "broadest-claim content words (stemmed, morphology-family matched) absent from full specification; data-driven stoplist removed words absent across >=100 unrelated patents",
+    "raw_flag_rate_pct": 22.04,
+    "audit_n": 100,
+    "audit": {
+      "generic": 80,
+      "substantive_supported": 18,
+      "substantive_unsupported": 2
+    },
+    "precision": 0.02,
+    "disposition": "retired \u2014 precision too low for census use"
+  },
+  "ai_first_sample": {
+    "n": 160,
+    "all_supported": 157,
+    "term_unsupported": 1,
+    "unclear": 2,
+    "point_estimate_pct": 0.6,
+    "wilson_95_ci_pct": [
+      0.03,
+      3.5
+    ],
+    "specimens": {
+      "sampled": "US-12437270-B2 (calling state system / event listener \u2014 no spec anchor)",
+      "from_screen_audit": [
+        "US-12385909-B2 (claimed metalloproteinase biomarker absent from spec biomarker disclosure)",
+        "US-12446356-B2 (prosecution-added 'discontinuities to expose side surfaces' \u2014 no textual anchor)"
+      ]
+    },
+    "disposition": "included as a sampled defect finding, reported alongside the headline"
+  }
+}

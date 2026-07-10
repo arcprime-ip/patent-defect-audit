@@ -1,0 +1,605 @@
+{
+ "chunk": 4,
+ "items": [
+  {
+   "publication_number": "US-12318559-B2",
+   "verdict": "supported",
+   "rationale": "septum 'may further comprise' blood wicking apertures - optional feature"
+  },
+  {
+   "publication_number": "US-12324183-B2",
+   "verdict": "supported",
+   "rationale": "spec contrasts programming gate (charge-trapping) vs switching gate (finfet-like, no trap) - distinction supports exclusion"
+  },
+  {
+   "publication_number": "US-12326606-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "first opposing portions described only as required structural element"
+  },
+  {
+   "publication_number": "US-12327782-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "raised structures described only as present invention feature"
+  },
+  {
+   "publication_number": "US-12331863-B2",
+   "verdict": "supported",
+   "rationale": "prior-art ribs cause disadvantages (discontinuous profile, trap dirt/stones)"
+  },
+  {
+   "publication_number": "US-12332179-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "porous solid material is required matrix; no optionality"
+  },
+  {
+   "publication_number": "US-12332234-B2",
+   "verdict": "supported",
+   "rationale": "ideal sample is pure plasma; broken blood cells undesirable, device separates them"
+  },
+  {
+   "publication_number": "US-12333270-B2",
+   "verdict": "supported",
+   "rationale": "second circuit input [23:8] covers reduced range without the MSB"
+  },
+  {
+   "publication_number": "US-12334342-B2",
+   "verdict": "supported",
+   "rationale": "'shape of the box may be' varied; concave corners one example embodiment"
+  },
+  {
+   "publication_number": "US-12334627-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "radiating elements described as required core element"
+  },
+  {
+   "publication_number": "US-12336770-B2",
+   "verdict": "supported",
+   "rationale": "'one or more electrodes can be located' / 'can optionally include' - optional"
+  },
+  {
+   "publication_number": "US-12336929-B2",
+   "verdict": "supported",
+   "rationale": "adhesive layer 'on at least a portion' implies regions without adhesive"
+  },
+  {
+   "publication_number": "US-12346296-B1",
+   "verdict": "unsupported_risk",
+   "rationale": "title records database not framed as optional or disadvantageous"
+  },
+  {
+   "publication_number": "US-12349523-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "conversion unit is central required element"
+  },
+  {
+   "publication_number": "US-12350830-B2",
+   "verdict": "supported",
+   "rationale": "alternative endpoint attachments listed (single-dof without orientation control)"
+  },
+  {
+   "publication_number": "US-12354924-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "die connectors described only as required present element"
+  },
+  {
+   "publication_number": "US-12362078-B2",
+   "verdict": "supported",
+   "rationale": "prior-art glass powder additive causes voids (disadvantage)"
+  },
+  {
+   "publication_number": "US-12363856-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "flow-equalizing holes are the required key feature"
+  },
+  {
+   "publication_number": "US-12366489-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "pmfes are required core elements"
+  },
+  {
+   "publication_number": "US-12366734-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "rearmost/rearward lenses described as required characteristics"
+  },
+  {
+   "publication_number": "US-12370354-B2",
+   "verdict": "supported",
+   "rationale": "background discusses force problems (too much/little insertion/removal force)"
+  },
+  {
+   "publication_number": "US-12375640-B2",
+   "verdict": "supported",
+   "rationale": "'it is not desired to display images of the fireplace element' + removal described"
+  },
+  {
+   "publication_number": "US-12376363-B2",
+   "verdict": "supported",
+   "rationale": "aluminum listed as one of several alternative materials/metals"
+  },
+  {
+   "publication_number": "US-12377633-B2",
+   "verdict": "supported",
+   "rationale": "coating 'may comprise' filler - optional listed component"
+  },
+  {
+   "publication_number": "US-12377766-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "rigid coaxial connection described as sole embodiment"
+  },
+  {
+   "publication_number": "US-12381176-B2",
+   "verdict": "supported",
+   "rationale": "posts 'may be recessed hence having undercuts'; fig shows no undercuts - both shown"
+  },
+  {
+   "publication_number": "US-12382387-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "subset of radios described as required method step; one term empty"
+  },
+  {
+   "publication_number": "US-12386027-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "interference central to method; second term empty excerpt"
+  },
+  {
+   "publication_number": "US-12388126-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "leakage-checking arrangement described as present component"
+  },
+  {
+   "publication_number": "US-12397414-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "force is central concept of dynamic model"
+  },
+  {
+   "publication_number": "US-12397591-B2",
+   "verdict": "supported",
+   "rationale": "'conductive member may not be in contact with carcass ply' - explicit optional non-contact"
+  },
+  {
+   "publication_number": "US-12406997-B2",
+   "verdict": "supported",
+   "rationale": "disadvantages of pooled/poorly-connected lithium deposition discussed"
+  },
+  {
+   "publication_number": "US-12412802-B2",
+   "verdict": "supported",
+   "rationale": "'in some embodiments an adhesive layer is used' - optional"
+  },
+  {
+   "publication_number": "US-12417312-B2",
+   "verdict": "supported",
+   "rationale": "compliance-driven filtering of application data of certain types is the theme"
+  },
+  {
+   "publication_number": "US-12420223-B2",
+   "verdict": "supported",
+   "rationale": "fuzzy filaments are an abrasion defect (disadvantage) to be resisted"
+  },
+  {
+   "publication_number": "US-12423857-B2",
+   "verdict": "supported",
+   "rationale": "first subset of tiles with humans is discarded - result free of them"
+  },
+  {
+   "publication_number": "US-12424085-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "subject vehicle is central required concept"
+  },
+  {
+   "publication_number": "US-12432583-B2",
+   "verdict": "supported",
+   "rationale": "spec contemplates coreset with a number of qcl-type-d (single case)"
+  },
+  {
+   "publication_number": "US-12434339-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "process stations described as required present element"
+  },
+  {
+   "publication_number": "US-12437018-B2",
+   "verdict": "supported",
+   "rationale": "criterion is webpage 'unaffiliated with' / dealer not participating - explicit"
+  },
+  {
+   "publication_number": "US-12438079-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "first negative term has empty excerpt"
+  },
+  {
+   "publication_number": "US-12441537-B2",
+   "verdict": "supported",
+   "rationale": "closure member (not filter) blocks particulates - supports absence of filtration member"
+  },
+  {
+   "publication_number": "US-12444221-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "'content' is generic central subject matter"
+  },
+  {
+   "publication_number": "US-12448194-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "protection panel is required core element; no optionality for its absence"
+  },
+  {
+   "publication_number": "US-12449999-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "'data' is generic required subject matter"
+  },
+  {
+   "publication_number": "US-12454918-B2",
+   "verdict": "supported",
+   "rationale": "power turbine 'mechanically disengaged from the mobile system' - explicit"
+  },
+  {
+   "publication_number": "US-12456185-B2",
+   "verdict": "supported",
+   "rationale": "patches 'may include overlapping portions' vs 'aligned adjacent' - alternatives"
+  },
+  {
+   "publication_number": "US-12458307-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "counting number of radiation photons is central required function"
+  },
+  {
+   "publication_number": "US-12462095-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "transcript is required input"
+  },
+  {
+   "publication_number": "US-12462170-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "vicinity user candidate described as required method element"
+  },
+  {
+   "publication_number": "US-12462267-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "'a factor' is central required concept"
+  },
+  {
+   "publication_number": "US-12466227-B2",
+   "verdict": "supported",
+   "rationale": "'disadvantage of such a compressed air reservoir' discussed"
+  },
+  {
+   "publication_number": "US-12466699-B2",
+   "verdict": "supported",
+   "rationale": "'may include respective perforating edges' / 'additional or alternative' - optional"
+  },
+  {
+   "publication_number": "US-12468338-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "first protrusions overlap described only as present feature"
+  },
+  {
+   "publication_number": "US-12471090-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "rate splitting is central required method"
+  },
+  {
+   "publication_number": "US-12476206-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "bond pads described generically as present; no explicit keep-out in excerpt"
+  },
+  {
+   "publication_number": "US-12483221-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "second dielectric layer not shown in excerpt; only first dielectric described"
+  },
+  {
+   "publication_number": "US-12483525-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "particular communication channel described as selectable, not clearly excluded"
+  },
+  {
+   "publication_number": "US-12486045-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "magnets are required core element"
+  },
+  {
+   "publication_number": "US-12490210-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "preamble fields not substantively discussed (boilerplate excerpt)"
+  },
+  {
+   "publication_number": "US-12490376-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "direct contact described as a feature, not framed for exclusion"
+  },
+  {
+   "publication_number": "US-12491339-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "prior-art column member described neutrally, no stated disadvantage"
+  },
+  {
+   "publication_number": "US-12493555-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "data corresponding to read is central required concept"
+  },
+  {
+   "publication_number": "US-12495322-B2",
+   "verdict": "supported",
+   "rationale": "spec distinguishes application vs non-application data and selects non-application portion"
+  },
+  {
+   "publication_number": "US-12501773-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "light emitting device is required core element"
+  },
+  {
+   "publication_number": "US-12502183-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "femur bone is central required subject"
+  },
+  {
+   "publication_number": "US-12505648-B1",
+   "verdict": "unsupported_risk",
+   "rationale": "multimodal input 'includes at least an image' - required"
+  },
+  {
+   "publication_number": "US-12505950-B2",
+   "verdict": "supported",
+   "rationale": "plating layers 'may not contain a glass component' - explicit"
+  },
+  {
+   "publication_number": "US-12506222-B2",
+   "verdict": "supported",
+   "rationale": "nanofibrous polymer 'may further include inorganic particles' - optional"
+  },
+  {
+   "publication_number": "US-12508686-B2",
+   "verdict": "supported",
+   "rationale": "prior-art through holes lead to problem (disadvantage) 'however, because the'"
+  },
+  {
+   "publication_number": "US-12511824-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "reference color is central required method element"
+  },
+  {
+   "publication_number": "US-12511862-B2",
+   "verdict": "supported",
+   "rationale": "noise and image artifacts framed as undesirable; technique robust against them"
+  },
+  {
+   "publication_number": "US-12515923-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "hoisted object is central required subject"
+  },
+  {
+   "publication_number": "US-12516870-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "LEDs described as the light source with no non-LED alternative shown"
+  },
+  {
+   "publication_number": "US-12518399-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "motion magnitude threshold not supported by excerpt"
+  },
+  {
+   "publication_number": "US-12519278-B2",
+   "verdict": "supported",
+   "rationale": "embodiment achieves beam overlap via a simple lens (no waveplate)"
+  },
+  {
+   "publication_number": "US-12523246-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "protruding portion contact described as structural feature"
+  },
+  {
+   "publication_number": "US-12528555-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "tire deformation is central required concept"
+  },
+  {
+   "publication_number": "US-12529469-B2",
+   "verdict": "supported",
+   "rationale": "background frames fluorescent tube as prior art replaced by LED retrofit"
+  },
+  {
+   "publication_number": "US-12532546-B2",
+   "verdict": "supported",
+   "rationale": "resist exposed to 'uv, far-uv, OR vuv' - alternatives support excluding vuv"
+  },
+  {
+   "publication_number": "US-12535285-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "exit openings of angled ports described as required structure"
+  },
+  {
+   "publication_number": "US-12535967-B2",
+   "verdict": "supported",
+   "rationale": "prior-art priority scheme disadvantage (needs eight queue buffers) discussed"
+  },
+  {
+   "publication_number": "US-12538429-B2",
+   "verdict": "supported",
+   "rationale": "conductive trace layer 'arranged on a surface' (not embedded), resistor embedded"
+  },
+  {
+   "publication_number": "US-12541049-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "specific excluded light-extraction mechanism not identified in excerpt"
+  },
+  {
+   "publication_number": "US-12542760-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "invention itself provides zero trust network access controls - contradictory"
+  },
+  {
+   "publication_number": "US-12546907-B2",
+   "verdict": "supported",
+   "rationale": "'method can further comprise' depositing ILD - optional step"
+  },
+  {
+   "publication_number": "US-12547477-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "microservices are required routing element"
+  },
+  {
+   "publication_number": "US-12550706-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "second conductive structure is required embedded element"
+  },
+  {
+   "publication_number": "US-12552096-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "radiation absorber is required for the fusing process"
+  },
+  {
+   "publication_number": "US-12552353-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "'the condition' is central required concept"
+  },
+  {
+   "publication_number": "US-12552410-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "first negative term has empty excerpt"
+  },
+  {
+   "publication_number": "US-12554021-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "RHCP signal is central required method element"
+  },
+  {
+   "publication_number": "US-12555239-B2",
+   "verdict": "supported",
+   "rationale": "problem areas identified and replaced/corrected - result free of them"
+  },
+  {
+   "publication_number": "US-12555478-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "excluding non-meeting navigation devices not discussed in excerpt"
+  },
+  {
+   "publication_number": "US-12555878-B2",
+   "verdict": "supported",
+   "rationale": "prior-art mixing inorganic material into adhesive reduces adhesion (disadvantage); invention keeps separate"
+  },
+  {
+   "publication_number": "US-12562308-B2",
+   "verdict": "supported",
+   "rationale": "'composite magnetic core does not have exposed air gaps' - explicit"
+  },
+  {
+   "publication_number": "US-12563823-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "switch unit connections described as required structure"
+  },
+  {
+   "publication_number": "US-12565013-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "composite layup is central required subject"
+  },
+  {
+   "publication_number": "US-12568244-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "user control object is central required element"
+  },
+  {
+   "publication_number": "US-12569374-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "channel feature not present in excerpt; absorbent material required"
+  },
+  {
+   "publication_number": "US-12576378-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "outflow grooves are the required core feature"
+  },
+  {
+   "publication_number": "US-12578801-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "touch detection area is central required element"
+  },
+  {
+   "publication_number": "US-12578966-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "processing order flag is required feature"
+  },
+  {
+   "publication_number": "US-12580231-B2",
+   "verdict": "supported",
+   "rationale": "interlayer/separator 'can include' solid-state electrolyte - optional"
+  },
+  {
+   "publication_number": "US-12582923-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "solid particles are the required subject; no solids-free embodiment shown"
+  },
+  {
+   "publication_number": "US-12583261-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "first/second rubber compounds are required defined tread materials"
+  },
+  {
+   "publication_number": "US-12586882-B2",
+   "verdict": "supported",
+   "rationale": "roof 'lacking a planar surface parallel to the base' - explicit"
+  },
+  {
+   "publication_number": "US-12587614-B1",
+   "verdict": "unsupported_risk",
+   "rationale": "audio streams described in background; not framed for exclusion"
+  },
+  {
+   "publication_number": "US-12588428-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "memory element is central required element"
+  },
+  {
+   "publication_number": "US-12588808-B2",
+   "verdict": "supported",
+   "rationale": "method corrects distortions / produces corrected image"
+  },
+  {
+   "publication_number": "US-12588885-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "minimum point detection is required method element"
+  },
+  {
+   "publication_number": "US-12591730-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "design rule check described as used process"
+  },
+  {
+   "publication_number": "US-12596604-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "optimal data source selection is required method"
+  },
+  {
+   "publication_number": "US-12599960-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "'100' is a reference numeral (lead-carbon sandwich); no exclusion support"
+  },
+  {
+   "publication_number": "US-12602624-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "output 'comprising a plurality of visual analytics' - required"
+  },
+  {
+   "publication_number": "US-12602951-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "matching data set is required; second term empty excerpt"
+  },
+  {
+   "publication_number": "US-12607473-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "driving data is required input"
+  },
+  {
+   "publication_number": "US-12608644-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "model configuration selection is required method"
+  },
+  {
+   "publication_number": "US-12608728-B2",
+   "verdict": "unsupported_risk",
+   "rationale": "all negative terms have empty excerpts"
+  }
+ ],
+ "tallies": {
+  "supported": 45,
+  "unsupported_risk": 74,
+  "unclear": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "batch": "0",
+  "items": [
+    {
+      "publication_number": "US-12504838-B2",
+      "term": "sensor panel",
+      "verdict": "refuted",
+      "rationale": "The concept is clearly described in the detailed description as the panel-form sensor the pen tip contacts: 'The sensor 30 forms the touch surface 3 a' and 'the sensor 30 is configured so that a plurality of linear electrodes 30 X and a plurality of linear electrodes 30 Y are arranged in a matrix fashion, and the sensor 30 is capacitively coupled with the stylus 2'; the Background also uses 'touch panel' ('uses electrodes provided in a touch panel'), so 'sensor panel' is a synonym for the described sensor 30/touch panel."
+    },
+    {
+      "publication_number": "US-12529847-B2",
+      "term": "linear portion",
+      "verdict": "refuted",
+      "rationale": "The Examples section of the description describes the non-tapered straight segment of each layer in other words: 'the second layer forms a rectangular cross section perpendicular to the center plane at width w 1 at the front side of the first layer, and extending down a length b of the center plane... wherein the second layer further forms a lateral taper away from the center plane from length b to length c' — a constant-width straight (linear) portion expressly distinguished from the tapered portion, exactly the claimed linear/tapered pairing."
+    },
+    {
+      "publication_number": "US-12489834-B2",
+      "term": "determining that the proxy is a DNAT router based on information in the header",
+      "verdict": "refuted",
+      "rationale": "The Summary recites the concept nearly verbatim: 'The determining can include identifying a load balancer Internet Protocol (IP) address in the header and determining that the proxy is a DNAT router based thereon'; the detailed description likewise explains that the agent 'sends a CONNECT request with a special header' and uses the returned header to 'identify that is it not a third party proxy, and possibly a DNAT router 155.'"
+    },
+    {
+      "publication_number": "US-12582428-B2",
+      "term": "the channel substantially forms an ellipse",
+      "verdict": "refuted",
+      "rationale": "The description conveys the concept of the channel tracing a substantially closed rounded (elliptical/circular) loop when the arcuate jaws are engaged on a bone: the channel 'runs through an internal face (10 a, 10 b) of the arcuate jaws,' 'guarantees a guided path for a cable around the bone of interest as it passes from one jaw to another,' has 'a radius of curvature that matches the bone it is encircling,' and 'when the jaws 4 a, 4 b are engaged on a bone, their distal ends 14 a, 14 b never touch' — a clear description of a substantially elliptical channel path, so the concept is not genuinely absent."
+    },
+    {
+      "publication_number": "US-12567416-B1",
+      "term": "previously-selected by a user for the second state of the device using a natural language interface",
+      "verdict": "refuted",
+      "rationale": "The description discloses content for the ambient (second) state that the user previously selected by voice: feedback data 'may include an indication of content requested by a user (e.g., selected and requested using an utterance),' the FIG. 2 example describes 'the user interrupting the playback to request that weather information be provided instead' during ambient output (which the recommender then uses to choose future ambient-state content), and models score 'spoken user feedback that selects the currently-output content' — a clear description of the claimed concept, so it is not genuinely absent."
+    }
+  ],
+  "tallies": {
+    "confirmed": 0,
+    "refuted": 5
+  }
+}

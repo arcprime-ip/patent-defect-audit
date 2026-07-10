@@ -1,0 +1,11 @@
+area,patents,claims,p50,p90,p95
+out_of_scope,2383,5808,125,271,341
+telecom_networking,2324,8067,163,307,372
+computing_software,1475,4851,169,335,402
+instruments_optics_physics,805,2424,158,306,359
+mechanical_industrial,692,1817,172,340,410
+fintech_business,606,1797,213,462,591
+electrical_hardware,452,1480,153,297,414
+medical_devices,442,1207,182,361,418
+semiconductors_memory,374,959,140,265,332
+transport_automotive,238,705,169,304,371

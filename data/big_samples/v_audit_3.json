@@ -1,0 +1,33 @@
+{
+  "batch": "3",
+  "items": [
+    {
+      "publication_number": "US-12581066-B2",
+      "term": "switching between candidate sets of weights (equal vs. unequal) for CIIP",
+      "verdict": "refuted",
+      "rationale": "The concept of selecting among candidate weight sets for CIIP (which the spec calls multiplex/Combined Intra Inter Prediction) is expressly described: 'the weighting may be performed using a set of weights selected from among the sets of weights as shown in FIG. 66' and 'an index, that indicates which weight is selected from among weights, may be signaled. The weights may be the same as weights created for an image block for a prediction mode like generalized bi-prediction mode' (whose weight sets include the equal 1/2-1/2 set and unequal sets); the spec also contrasts equal weighting ('simply averaging', 'weighted average') with applying different weights."
+    },
+    {
+      "publication_number": "US-12451319-B2",
+      "term": "conical section of the magnetic suppressor electrode",
+      "verdict": "confirmed",
+      "rationale": "The written description (verified in full on both Google Patents and FreePatentsOnline) never uses 'conical,' 'cone,' 'taper,' 'frustum,' 'funnel,' 'sloped,' 'angled,' or any other geometric shape description of the magnetic suppressor electrode — it describes only its materials, shielding function, and that it 'surrounds at least a portion of the electron emitter'; 'conical section' appears exclusively in the claims (claims 1, 10, and the system claim), so the concept is genuinely absent from the specification."
+    },
+    {
+      "publication_number": "US-12526475-B2",
+      "term": "access unit (combining first and second subpictures to generate access units)",
+      "verdict": "refuted",
+      "rationale": "The Summary recites the claim language verbatim — 'combines the first subpictures and the second subpictures to generate access units corresponding to the points of time; and reproduces the access units generated' — and the detailed description of FIG. 110 elaborates: 'The DASH decoder combines subpictures from different segments to form one access unit (AU). The number of subpictures that are combined in one access unit (AU) may be signalled in an SPS.'"
+    },
+    {
+      "publication_number": "US-12581054-B2",
+      "term": "slope of the edge used to derive perimeter or area of the pattern",
+      "verdict": "refuted",
+      "rationale": "The detailed description states this nearly verbatim: 'the synchronization system 502 may determine a slope of the edge; based on at least the slope, determine a perimeter or area of the pattern; and determine the center of the pattern based on the perimeter or the area of the pattern,' and further explains that the system 'may then determine the perimeter or area based on the slope and/or the line of the edge by extrapolating, because the other edge may be assumed to be parallel (in the case of a parallelogram).'"
+    }
+  ],
+  "tallies": {
+    "confirmed": 1,
+    "refuted": 3
+  }
+}

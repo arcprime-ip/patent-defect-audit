@@ -1,0 +1,39 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='760' height='334' viewBox='0 0 760 334'>
+<rect width='760' height='334' fill='#fcfcfb'/>
+<text x='24' y='32' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='16' font-weight='700' fill='#0b0b0b'>Top-decile-long claim rate, by industry</text>
+<line x1='225' y1='58' x2='225' y2='304' stroke='#e8e7e2'/>
+<text x='225' y='52' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10' fill='#8a897f' text-anchor='middle'>0.0%</text>
+<line x1='339' y1='58' x2='339' y2='304' stroke='#e8e7e2'/>
+<text x='339' y='52' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10' fill='#8a897f' text-anchor='middle'>5.0%</text>
+<line x1='452' y1='58' x2='452' y2='304' stroke='#e8e7e2'/>
+<text x='452' y='52' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10' fill='#8a897f' text-anchor='middle'>10.0%</text>
+<line x1='566' y1='58' x2='566' y2='304' stroke='#e8e7e2'/>
+<text x='566' y='52' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10' fill='#8a897f' text-anchor='middle'>15.0%</text>
+<line x1='680' y1='58' x2='680' y2='304' stroke='#e8e7e2'/>
+<text x='680' y='52' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10' fill='#8a897f' text-anchor='middle'>20.0%</text>
+<text x='215' y='78' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#d1490f' text-anchor='end'>Banking & Payments</text>
+<rect x='225' y='64' width='343.5' height='20' rx='3' fill='#d1490f'/>
+<text x='575.5' y='78' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>15.1%</text>
+<text x='215' y='107' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b' text-anchor='end'>All other technology areas</text>
+<rect x='225' y='93' width='279.8' height='20' rx='3' fill='#9aa3ad'/>
+<text x='511.8' y='107' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>12.3%</text>
+<text x='215' y='136' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b' text-anchor='end'>Automotive</text>
+<rect x='225' y='122' width='225.2' height='20' rx='3' fill='#9aa3ad'/>
+<text x='457.2' y='136' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>9.9%</text>
+<text x='215' y='165' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b' text-anchor='end'>Consumer Electronics</text>
+<rect x='225' y='151' width='200.2' height='20' rx='3' fill='#9aa3ad'/>
+<text x='432.2' y='165' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>8.8%</text>
+<text x='215' y='194' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b' text-anchor='end'>Telecom & Networking</text>
+<rect x='225' y='180' width='170.6' height='20' rx='3' fill='#9aa3ad'/>
+<text x='402.6' y='194' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>7.5%</text>
+<text x='215' y='223' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b' text-anchor='end'>Software & Internet</text>
+<rect x='225' y='209' width='150.2' height='20' rx='3' fill='#9aa3ad'/>
+<text x='382.1' y='223' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>6.6%</text>
+<text x='215' y='252' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b' text-anchor='end'>Semiconductors</text>
+<rect x='225' y='238' width='88.7' height='20' rx='3' fill='#9aa3ad'/>
+<text x='320.7' y='252' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>3.9%</text>
+<text x='215' y='281' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#0b0b0b' text-anchor='end'>Medical Devices</text>
+<rect x='225' y='267' width='79.6' height='20' rx='3' fill='#9aa3ad'/>
+<text x='311.6' y='281' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>3.5%</text>
+<text x='24' y='324' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#8a897f'>Share of patents whose broadest claim exceeds its own technology area's flag line (265–462 words) — the longest decile of litigated claims in that field.</text>
+</svg>

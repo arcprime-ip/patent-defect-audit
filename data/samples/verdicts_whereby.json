@@ -1,0 +1,512 @@
+{
+ "detector": "whereby",
+ "standard": "Texas Instruments v. ITC (Fed. Cir. 1993) \u2014 result-only whereby gets no weight",
+ "adjudicator": "claude-opus-4-8, per-item pass",
+ "items": [
+  {
+   "publication_number": "US-12318082-B2",
+   "claim_num": 11,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12323400-B2",
+   "claim_num": 19,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12324771-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12327130-B2",
+   "claim_num": 13,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12331908-B2",
+   "claim_num": 1,
+   "verdict": "defensible"
+  },
+  {
+   "publication_number": "US-12331947-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12337447-B1",
+   "claim_num": 11,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12343027-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12343055-B1",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12352244-B2",
+   "claim_num": 13,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12354155-B2",
+   "claim_num": 11,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12354202-B1",
+   "claim_num": 1,
+   "verdict": "defensible"
+  },
+  {
+   "publication_number": "US-12354786-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12358696-B2",
+   "claim_num": 5,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12364559-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12365421-B1",
+   "claim_num": 10,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12370577-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12371212-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12372138-B1",
+   "claim_num": 15,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12372164-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12373315-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12377950-B2",
+   "claim_num": 9,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12379022-B2",
+   "claim_num": 9,
+   "verdict": "defensible"
+  },
+  {
+   "publication_number": "US-12379306-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12380818-B1",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12381659-B2",
+   "claim_num": 17,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12386918-B2",
+   "claim_num": 20,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12387634-B1",
+   "claim_num": 1,
+   "verdict": "defensible"
+  },
+  {
+   "publication_number": "US-12387734-B2",
+   "claim_num": 1,
+   "verdict": "defensible"
+  },
+  {
+   "publication_number": "US-12388629-B2",
+   "claim_num": 15,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12390267-B2",
+   "claim_num": 13,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12392493-B2",
+   "claim_num": 22,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12394931-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12402274-B1",
+   "claim_num": 20,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12403618-B2",
+   "claim_num": 22,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12405919-B2",
+   "claim_num": 8,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12406091-B2",
+   "claim_num": 21,
+   "verdict": "defensible"
+  },
+  {
+   "publication_number": "US-12408898-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12409939-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12410793-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12414782-B2",
+   "claim_num": 10,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12419777-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12422148-B1",
+   "claim_num": 23,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12426204-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12427724-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12433766-B2",
+   "claim_num": 1,
+   "verdict": "defensible"
+  },
+  {
+   "publication_number": "US-12438119-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12440788-B2",
+   "claim_num": 1,
+   "verdict": "defensible"
+  },
+  {
+   "publication_number": "US-12441277-B1",
+   "claim_num": 11,
+   "verdict": "defensible"
+  },
+  {
+   "publication_number": "US-12441527-B2",
+   "claim_num": 5,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12447886-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12452063-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12452282-B2",
+   "claim_num": 11,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12454043-B2",
+   "claim_num": 16,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12454944-B2",
+   "claim_num": 24,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12455142-B1",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12458908-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12460737-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12462274-B1",
+   "claim_num": 14,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12465915-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12466410-B2",
+   "claim_num": 9,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12466482-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12468041-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12468159-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12469636-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12472878-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12476395-B2",
+   "claim_num": 16,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12481773-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12486900-B2",
+   "claim_num": 12,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12492871-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12496847-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12498087-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12500622-B2",
+   "claim_num": 10,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12502648-B2",
+   "claim_num": 4,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12502687-B2",
+   "claim_num": 18,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12506369-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12506647-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12508636-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12512534-B2",
+   "claim_num": 14,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12512611-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12514736-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12515750-B2",
+   "claim_num": 10,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12515856-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12526187-B2",
+   "claim_num": 14,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12531628-B2",
+   "claim_num": 16,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12533225-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12533261-B2",
+   "claim_num": 20,
+   "verdict": "defensible"
+  },
+  {
+   "publication_number": "US-12535290-B1",
+   "claim_num": 15,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12537593-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12537811-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12542399-B2",
+   "claim_num": 12,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12542428-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12545568-B2",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12551292-B2",
+   "claim_num": 18,
+   "verdict": "defensible"
+  },
+  {
+   "publication_number": "US-12551685-B2",
+   "claim_num": 1,
+   "verdict": "defensible"
+  },
+  {
+   "publication_number": "US-12556440-B2",
+   "claim_num": 1,
+   "verdict": "false_positive"
+  },
+  {
+   "publication_number": "US-12558111-B2",
+   "claim_num": 13,
+   "verdict": "defensible"
+  },
+  {
+   "publication_number": "US-12560245-B2",
+   "claim_num": 9,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12561213-B1",
+   "claim_num": 1,
+   "verdict": "true"
+  },
+  {
+   "publication_number": "US-12562528-B2",
+   "claim_num": 18,
+   "verdict": "defensible"
+  }
+ ],
+ "tallies": {
+  "true": 45,
+  "defensible": 14,
+  "false_positive": 41
+ }
+}

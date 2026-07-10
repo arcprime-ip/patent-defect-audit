@@ -1,0 +1,565 @@
+{
+ "chunk": 2,
+ "items": [
+  {
+   "publication_number": "US-12319300-B2",
+   "verdict": "supported",
+   "reason": "error-free vs error-containing activity states discussed as distinct alternative conditions"
+  },
+  {
+   "publication_number": "US-12321631-B2",
+   "verdict": "unsupported_risk",
+   "reason": "'first subset of data' appears only as required functional write operation; no absence contemplated"
+  },
+  {
+   "publication_number": "US-12326416-B2",
+   "verdict": "unsupported_risk",
+   "reason": "capture reagents described only as essential biofet surface receptors; no reagent-free variant"
+  },
+  {
+   "publication_number": "US-12328491-B1",
+   "verdict": "unsupported_risk",
+   "reason": "adhesive is core mounting means; no adhesive-free embodiment shown"
+  },
+  {
+   "publication_number": "US-12328495-B2",
+   "verdict": "supported",
+   "reason": "monitoring mode and assistant mode presented as distinct alternative modes; first operation tied to monitoring"
+  },
+  {
+   "publication_number": "US-12328890-B2",
+   "verdict": "unsupported_risk",
+   "reason": "first barrier layer described only as required part of conductive feature stack"
+  },
+  {
+   "publication_number": "US-12329041-B2",
+   "verdict": "supported",
+   "reason": "multiple SOT-MRAM types and internal-vs-external field discussed as alternatives"
+  },
+  {
+   "publication_number": "US-12334297-B2",
+   "verdict": "unsupported_risk",
+   "reason": "first anode electrode described only as required structural element"
+  },
+  {
+   "publication_number": "US-12338045-B2",
+   "verdict": "unsupported_risk",
+   "reason": "product only appears as core content; no discussion of omitting/not-removing it"
+  },
+  {
+   "publication_number": "US-12338867-B2",
+   "verdict": "unsupported_risk",
+   "reason": "braking band's second material is a required structural element; no alternative shown"
+  },
+  {
+   "publication_number": "US-12342637-B2",
+   "verdict": "unsupported_risk",
+   "reason": "SNIR filter shown only as employed to solve IR contamination; no filter-free embodiment"
+  },
+  {
+   "publication_number": "US-12343175-B2",
+   "verdict": "unsupported_risk",
+   "reason": "signal-segment quality/length only appear as functional parameters, not omittable"
+  },
+  {
+   "publication_number": "US-12343520-B2",
+   "verdict": "unsupported_risk",
+   "reason": "inlet/outlet valves described only as present device components"
+  },
+  {
+   "publication_number": "US-12346426-B2",
+   "verdict": "unsupported_risk",
+   "reason": "devices/questions only appear as functional authentication steps"
+  },
+  {
+   "publication_number": "US-12354341-B2",
+   "verdict": "unsupported_risk",
+   "reason": "second layer only appears as required functional NN layer"
+  },
+  {
+   "publication_number": "US-12355587-B2",
+   "verdict": "unsupported_risk",
+   "reason": "main frame in first period only appears as core required transmission"
+  },
+  {
+   "publication_number": "US-12356768-B2",
+   "verdict": "supported",
+   "reason": "cover layer framed as 'at least one embodiment', implying embodiments without it"
+  },
+  {
+   "publication_number": "US-12362220-B2",
+   "verdict": "unsupported_risk",
+   "reason": "inorganic fillers are core to the molding method; no filler-free variant"
+  },
+  {
+   "publication_number": "US-12365132-B2",
+   "verdict": "unsupported_risk",
+   "reason": "photopolymer resin contact is central to curing method"
+  },
+  {
+   "publication_number": "US-12372081-B2",
+   "verdict": "supported",
+   "reason": "dirty vs clean pumping unit groups discussed with 'in some embodiments' alternatives"
+  },
+  {
+   "publication_number": "US-12379971-B2",
+   "verdict": "unsupported_risk",
+   "reason": "'one or more working' only appears as generic functional resource"
+  },
+  {
+   "publication_number": "US-12380893-B1",
+   "verdict": "supported",
+   "reason": "third value (td) expressly 'optionally' quantized/used"
+  },
+  {
+   "publication_number": "US-12386950-B2",
+   "verdict": "supported",
+   "reason": "'clean' server described as not compromised by malware; absence discussed"
+  },
+  {
+   "publication_number": "US-12392795-B2",
+   "verdict": "supported",
+   "reason": "spec expressly describes targeted-component-free sample"
+  },
+  {
+   "publication_number": "US-12394142-B2",
+   "verdict": "unsupported_risk",
+   "reason": "image capturing apparatus only appears in background/functional context"
+  },
+  {
+   "publication_number": "US-12394797-B2",
+   "verdict": "supported",
+   "reason": "spec expressly steps down water content to <1%, discussing near-absence"
+  },
+  {
+   "publication_number": "US-12397243-B2",
+   "verdict": "supported",
+   "reason": "raffinate with vs without residual moisture (dehumidification) discussed as distinct states"
+  },
+  {
+   "publication_number": "US-12399473-B2",
+   "verdict": "unsupported_risk",
+   "reason": "second nodes only appear as functional model nodes"
+  },
+  {
+   "publication_number": "US-12400163-B1",
+   "verdict": "unsupported_risk",
+   "reason": "weakest term ('semi matrix in when') has empty excerpt; charging module only background"
+  },
+  {
+   "publication_number": "US-12406483-B2",
+   "verdict": "unsupported_risk",
+   "reason": "training data only appears as required functional input"
+  },
+  {
+   "publication_number": "US-12408416-B2",
+   "verdict": "supported",
+   "reason": "chip back-surface roughness rp graphed for conventional vs embodiment, thresholds discussed"
+  },
+  {
+   "publication_number": "US-12411249-B2",
+   "verdict": "unsupported_risk",
+   "reason": "target object only appears in required integrity-monitoring capability"
+  },
+  {
+   "publication_number": "US-12412901-B2",
+   "verdict": "supported",
+   "reason": "lithium pooling/weak connection expressly described as a disadvantage"
+  },
+  {
+   "publication_number": "US-12413746-B2",
+   "verdict": "supported",
+   "reason": "plurality of prediction modes with alternatives; selecting mode other than first supported"
+  },
+  {
+   "publication_number": "US-12414359-B2",
+   "verdict": "unsupported_risk",
+   "reason": "fill metal only described as required deposited layer"
+  },
+  {
+   "publication_number": "US-12418081-B2",
+   "verdict": "unsupported_risk",
+   "reason": "temperature-sensor thermal networks discussed but direct-contact absence not clearly supported"
+  },
+  {
+   "publication_number": "US-12420003-B2",
+   "verdict": "unsupported_risk",
+   "reason": "expander device described only as core required expansion means"
+  },
+  {
+   "publication_number": "US-12426092-B2",
+   "verdict": "unsupported_risk",
+   "reason": "guard bands are core required elements of the method"
+  },
+  {
+   "publication_number": "US-12428966-B2",
+   "verdict": "unsupported_risk",
+   "reason": "load transfer bearing is core required mechanism"
+  },
+  {
+   "publication_number": "US-12432953-B2",
+   "verdict": "unsupported_risk",
+   "reason": "weakest term (silicide region) empty excerpt; second epitaxial layer only required"
+  },
+  {
+   "publication_number": "US-12433488-B2",
+   "verdict": "supported",
+   "reason": "data-quality assessment expressly removes contaminated/low-quality Raman data"
+  },
+  {
+   "publication_number": "US-12436429-B2",
+   "verdict": "unsupported_risk",
+   "reason": "'plurality of slots' not addressed in excerpts; only pixels/panel shown"
+  },
+  {
+   "publication_number": "US-12437021-B2",
+   "verdict": "unsupported_risk",
+   "reason": "first digital component only appears as required functional data"
+  },
+  {
+   "publication_number": "US-12438110-B2",
+   "verdict": "supported",
+   "reason": "molding material listed as one alternative among many dielectric/encapsulant options"
+  },
+  {
+   "publication_number": "US-12438350-B2",
+   "verdict": "unsupported_risk",
+   "reason": "sealant is core required feature (anchors compress sealant)"
+  },
+  {
+   "publication_number": "US-12442510-B2",
+   "verdict": "unsupported_risk",
+   "reason": "laser-modified down converter is the core inventive feature; no clear omittability"
+  },
+  {
+   "publication_number": "US-12442559-B2",
+   "verdict": "unsupported_risk",
+   "reason": "operation data only appears as functional/background monitoring input"
+  },
+  {
+   "publication_number": "US-12444672-B2",
+   "verdict": "unsupported_risk",
+   "reason": "dielectric material central to hybrid bonding; no dielectric-free variant"
+  },
+  {
+   "publication_number": "US-12448178-B2",
+   "verdict": "unsupported_risk",
+   "reason": "second plurality of ridges is a required structural pattern element"
+  },
+  {
+   "publication_number": "US-12451667-B2",
+   "verdict": "supported",
+   "reason": "adhesive framed as 'at least one embodiment' with 'optionally', implying variants without"
+  },
+  {
+   "publication_number": "US-12455983-B2",
+   "verdict": "unsupported_risk",
+   "reason": "data range only appears in functional verification context"
+  },
+  {
+   "publication_number": "US-12456581-B2",
+   "verdict": "supported",
+   "reason": "spec expressly defines outer layer as everything except the inner-layer portion"
+  },
+  {
+   "publication_number": "US-12457151-B2",
+   "verdict": "unsupported_risk",
+   "reason": "'regions' only in figure descriptions; no support for excluding regions"
+  },
+  {
+   "publication_number": "US-12467984-B2",
+   "verdict": "unsupported_risk",
+   "reason": "mechanical stress is the core test condition; no stress-free variant"
+  },
+  {
+   "publication_number": "US-12467985-B2",
+   "verdict": "unsupported_risk",
+   "reason": "mechanical stress is the core test condition; no stress-free variant"
+  },
+  {
+   "publication_number": "US-12471061-B2",
+   "verdict": "supported",
+   "reason": "same time-domain resource collision expressly described as a half-duplex disadvantage"
+  },
+  {
+   "publication_number": "US-12476135-B2",
+   "verdict": "unsupported_risk",
+   "reason": "second encapsulant only described as required deposited layer"
+  },
+  {
+   "publication_number": "US-12482624-B2",
+   "verdict": "unsupported_risk",
+   "reason": "conductive member described only as required contact-material element"
+  },
+  {
+   "publication_number": "US-12488320-B2",
+   "verdict": "supported",
+   "reason": "visible-light camera's failure under low light expressly discussed vs multispectral alternative"
+  },
+  {
+   "publication_number": "US-12489106-B2",
+   "verdict": "unsupported_risk",
+   "reason": "polar solvents are the selected/preferred class; no non-polar alternative excerpted"
+  },
+  {
+   "publication_number": "US-12495339-B2",
+   "verdict": "unsupported_risk",
+   "reason": "fault detection is the core function; no fault-free exclusion supported"
+  },
+  {
+   "publication_number": "US-12495954-B2",
+   "verdict": "supported",
+   "reason": "spec expressly defines cable as having no through path for gas flow"
+  },
+  {
+   "publication_number": "US-12501598-B2",
+   "verdict": "unsupported_risk",
+   "reason": "second member only appears in required attach/detach functional context"
+  },
+  {
+   "publication_number": "US-12504738-B2",
+   "verdict": "unsupported_risk",
+   "reason": "base layers are required identified elements of the method"
+  },
+  {
+   "publication_number": "US-12506097-B2",
+   "verdict": "unsupported_risk",
+   "reason": "'portion of surface' only appears as generic functional region"
+  },
+  {
+   "publication_number": "US-12509060-B2",
+   "verdict": "supported",
+   "reason": "turning inner (braked) vs outer (load source) wheels distinguished as alternatives"
+  },
+  {
+   "publication_number": "US-12510221-B2",
+   "verdict": "unsupported_risk",
+   "reason": "optical structures are core required deflecting features"
+  },
+  {
+   "publication_number": "US-12510232-B1",
+   "verdict": "supported",
+   "reason": "PCBs expressly described as a disadvantage limiting 360-degree illumination"
+  },
+  {
+   "publication_number": "US-12510471-B2",
+   "verdict": "unsupported_risk",
+   "reason": "attenuating elements are core required components"
+  },
+  {
+   "publication_number": "US-12510888-B2",
+   "verdict": "supported",
+   "reason": "data elements expressly removed on detected errors/anomalies"
+  },
+  {
+   "publication_number": "US-12512390-B2",
+   "verdict": "unsupported_risk",
+   "reason": "'material' generic; thermal interface material is core"
+  },
+  {
+   "publication_number": "US-12512404-B2",
+   "verdict": "unsupported_risk",
+   "reason": "nitride layer only described as required STI/spacer layer"
+  },
+  {
+   "publication_number": "US-12512477-B2",
+   "verdict": "supported",
+   "reason": "solid-state batteries (no liquid electrolyte) expressly described with advantages"
+  },
+  {
+   "publication_number": "US-12513168-B2",
+   "verdict": "unsupported_risk",
+   "reason": "first device only appears in required crowdsourcing functional context"
+  },
+  {
+   "publication_number": "US-12516949-B2",
+   "verdict": "unsupported_risk",
+   "reason": "facilities only appear as functional search results"
+  },
+  {
+   "publication_number": "US-12517898-B2",
+   "verdict": "unsupported_risk",
+   "reason": "data assets only appear as functional labeled sets"
+  },
+  {
+   "publication_number": "US-12524620-B2",
+   "verdict": "supported",
+   "reason": "optional attribute expressly 'not necessary' vs mandatory attribute"
+  },
+  {
+   "publication_number": "US-12528221-B2",
+   "verdict": "unsupported_risk",
+   "reason": "bonding is core process step; pre-bond state noted but exclusion not clearly supported"
+  },
+  {
+   "publication_number": "US-12529857-B2",
+   "verdict": "supported",
+   "reason": "connected vs non-connected portions expressly described as alternatives"
+  },
+  {
+   "publication_number": "US-12532105-B2",
+   "verdict": "supported",
+   "reason": "encapsulant expressly 'optionally' included in cavity"
+  },
+  {
+   "publication_number": "US-12535586-B2",
+   "verdict": "unsupported_risk",
+   "reason": "lidar input signal light is core required functional element"
+  },
+  {
+   "publication_number": "US-12535806-B2",
+   "verdict": "unsupported_risk",
+   "reason": "fluctuation signal components are core trained model features"
+  },
+  {
+   "publication_number": "US-12540685-B2",
+   "verdict": "supported",
+   "reason": "poppet contact (closed) vs no-contact (open) states both described"
+  },
+  {
+   "publication_number": "US-12541804-B2",
+   "verdict": "unsupported_risk",
+   "reason": "power generation deficit only appears as background problem context"
+  },
+  {
+   "publication_number": "US-12542141-B2",
+   "verdict": "supported",
+   "reason": "digital artifacts expressly identified and removed by the system"
+  },
+  {
+   "publication_number": "US-12543463-B2",
+   "verdict": "supported",
+   "reason": "dummy wiring expressly removed vs prior-art filling"
+  },
+  {
+   "publication_number": "US-12547969-B2",
+   "verdict": "supported",
+   "reason": "spec expressly describes there might not be a network connection"
+  },
+  {
+   "publication_number": "US-12547975-B2",
+   "verdict": "unsupported_risk",
+   "reason": "forecasted orders are core to recommendation; both actual/forecasted required"
+  },
+  {
+   "publication_number": "US-12548171-B2",
+   "verdict": "unsupported_risk",
+   "reason": "motion magnitudes not addressed in excerpts; image elements only core"
+  },
+  {
+   "publication_number": "US-12548656-B2",
+   "verdict": "unsupported_risk",
+   "reason": "graphical elements only appear as functional interface data"
+  },
+  {
+   "publication_number": "US-12555828-B2",
+   "verdict": "supported",
+   "reason": "spec expressly states conductive layer not disposed on periphery of resin film"
+  },
+  {
+   "publication_number": "US-12557641-B2",
+   "verdict": "unsupported_risk",
+   "reason": "pores are core to the low-k material invention"
+  },
+  {
+   "publication_number": "US-12560198-B2",
+   "verdict": "unsupported_risk",
+   "reason": "center post is core required structural element"
+  },
+  {
+   "publication_number": "US-12560321-B2",
+   "verdict": "supported",
+   "reason": "pyrolysis products expressly 'optionally' extracted"
+  },
+  {
+   "publication_number": "US-12561006-B2",
+   "verdict": "supported",
+   "reason": "non-transmission area expressly defined as portion NOT transmitted to counterpart"
+  },
+  {
+   "publication_number": "US-12561798-B2",
+   "verdict": "unsupported_risk",
+   "reason": "contrast agent is core required functional element"
+  },
+  {
+   "publication_number": "US-12566168-B2",
+   "verdict": "supported",
+   "reason": "ionic surfactants expressly described as failing to provide improved clarity"
+  },
+  {
+   "publication_number": "US-12567855-B2",
+   "verdict": "unsupported_risk",
+   "reason": "magnetic coupling is core required resonator feature"
+  },
+  {
+   "publication_number": "US-12574166-B2",
+   "verdict": "unsupported_risk",
+   "reason": "NACK count not addressed in excerpts; only background"
+  },
+  {
+   "publication_number": "US-12574780-B2",
+   "verdict": "supported",
+   "reason": "refraining from measuring CLI in a portion (remainder) expressly described"
+  },
+  {
+   "publication_number": "US-12575409-B2",
+   "verdict": "unsupported_risk",
+   "reason": "high resistance layer is core; only placement alternatives, not absence, discussed"
+  },
+  {
+   "publication_number": "US-12580725-B2",
+   "verdict": "supported",
+   "reason": "harmonics expressly described as undesirable out-of-band spurious emissions"
+  },
+  {
+   "publication_number": "US-12581071-B2",
+   "verdict": "supported",
+   "reason": "xt partitioning expressly described as different from quadtree"
+  },
+  {
+   "publication_number": "US-12584466-B2",
+   "verdict": "unsupported_risk",
+   "reason": "alternator is core required power-conversion component"
+  },
+  {
+   "publication_number": "US-12593338-B2",
+   "verdict": "unsupported_risk",
+   "reason": "resource elements only appear as background CCE structure"
+  },
+  {
+   "publication_number": "US-12593498-B2",
+   "verdict": "supported",
+   "reason": "work function layer uses TDMAT not TiCl4; precursor alternatives distinguished"
+  },
+  {
+   "publication_number": "US-12599894-B2",
+   "verdict": "supported",
+   "reason": "palladium supply shortage expressly described as disadvantage/motivation to reduce"
+  },
+  {
+   "publication_number": "US-12599967-B2",
+   "verdict": "unsupported_risk",
+   "reason": "LOF defects are the core test subject; no omittability"
+  },
+  {
+   "publication_number": "US-12601685-B2",
+   "verdict": "supported",
+   "reason": "detector expressly described as absent of a spectrometer"
+  },
+  {
+   "publication_number": "US-12605042-B2",
+   "verdict": "supported",
+   "reason": "active (hand space) vs passive (no hand space) positions both described"
+  },
+  {
+   "publication_number": "US-12610796-B2",
+   "verdict": "unsupported_risk",
+   "reason": "air gap is core structural feature being protected"
+  }
+ ],
+ "tallies": {
+  "supported": 42,
+  "unsupported_risk": 69,
+  "unclear": 0
+ }
+}

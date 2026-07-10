@@ -1,0 +1,475 @@
+{
+"chunk": 5,
+"items": [
+{
+"publication_number": "US-12318564-B2",
+"verdict": "supported",
+"reason": "spec describes 'seams of interruption' where perforations are periodically interrupted = affirmative absence of perforations"
+},
+{
+"publication_number": "US-12322139-B2",
+"verdict": "unsupported_risk",
+"reason": "'plurality'/sensors are required/background; no basis to exclude"
+},
+{
+"publication_number": "US-12322477-B1",
+"verdict": "unsupported_risk",
+"reason": "mismatches are core to the half-matching method; no exclusion basis"
+},
+{
+"publication_number": "US-12324097-B2",
+"verdict": "supported",
+"reason": "spec expressly states metal reflow portion 'is not electrically connected with the pcb'"
+},
+{
+"publication_number": "US-12324230-B2",
+"verdict": "supported",
+"reason": "spec expressly: second fin structures 'do not have epitaxy structures formed on them'"
+},
+{
+"publication_number": "US-12335386-B2",
+"verdict": "supported",
+"reason": "spec expressly describes erasing the used second one-time key from the table"
+},
+{
+"publication_number": "US-12341993-B2",
+"verdict": "supported",
+"reason": "spec expressly addresses 'position that is not a dc component'"
+},
+{
+"publication_number": "US-12343966-B2",
+"verdict": "unsupported_risk",
+"reason": "only background about wear-resistant foil; protruding particles not discussed as optional/absent"
+},
+{
+"publication_number": "US-12344156-B2",
+"verdict": "unsupported_risk",
+"reason": "cargo item is functional storage object; no exclusion basis"
+},
+{
+"publication_number": "US-12349968-B2",
+"verdict": "supported",
+"reason": "linear arm 'first portion surrounded by a dielectric, second portion...' implies portion free of dielectric"
+},
+{
+"publication_number": "US-12351373-B2",
+"verdict": "supported",
+"reason": "threads described as alternative ('or other inward protruding features such as a rib or ring') and prior-art threads' disadvantages discussed"
+},
+{
+"publication_number": "US-12353211-B1",
+"verdict": "supported",
+"reason": "safe region affirmatively described as 'clear of obstacles'"
+},
+{
+"publication_number": "US-12353507-B1",
+"verdict": "unsupported_risk",
+"reason": "reference star is core to method steps; no exclusion basis"
+},
+{
+"publication_number": "US-12354338-B2",
+"verdict": "supported",
+"reason": "Phase I embodiment 'may not consider and analyze knots and surface defects' = embodiment without the term"
+},
+{
+"publication_number": "US-12357784-B2",
+"verdict": "unsupported_risk",
+"reason": "ResMed boilerplate; flow of air is required/background"
+},
+{
+"publication_number": "US-12357793-B2",
+"verdict": "unsupported_risk",
+"reason": "all sections have openings; no described absence"
+},
+{
+"publication_number": "US-12358136-B2",
+"verdict": "unsupported_risk",
+"reason": "torque/work are required computations; no exclusion basis"
+},
+{
+"publication_number": "US-12359600-B2",
+"verdict": "supported",
+"reason": "openings optional/alternative: mixer 'may include' openings, or rely on blades/flow paths"
+},
+{
+"publication_number": "US-12375605-B2",
+"verdict": "supported",
+"reason": "recording 'includes communications prior to obtaining' restriction = subsequent excluded"
+},
+{
+"publication_number": "US-12379614-B2",
+"verdict": "unsupported_risk",
+"reason": "reflectors are required features; no absence/alternative"
+},
+{
+"publication_number": "US-12386975-B2",
+"verdict": "unsupported_risk",
+"reason": "confidence-score threshold basis not shown in excerpt; only generic attribute matching"
+},
+{
+"publication_number": "US-12394741-B2",
+"verdict": "unsupported_risk",
+"reason": "adhesion layers described as formed/required; no absence"
+},
+{
+"publication_number": "US-12403870-B2",
+"verdict": "unsupported_risk",
+"reason": "resistance detection is core; no exclusion basis"
+},
+{
+"publication_number": "US-12406946-B2",
+"verdict": "unsupported_risk",
+"reason": "vertical terminal contact material is required composition"
+},
+{
+"publication_number": "US-12408406-B2",
+"verdict": "unsupported_risk",
+"reason": "nitride capping layer described as present/required"
+},
+{
+"publication_number": "US-12409774-B2",
+"verdict": "unsupported_risk",
+"reason": "plurality of LEDs required; disadvantage discussed relates to prior-art units generally"
+},
+{
+"publication_number": "US-12414340-B2",
+"verdict": "unsupported_risk",
+"reason": "fill metal layer required; no absence"
+},
+{
+"publication_number": "US-12415655-B2",
+"verdict": "unsupported_risk",
+"reason": "cylindrical segment is required structural feature"
+},
+{
+"publication_number": "US-12421877-B2",
+"verdict": "supported",
+"reason": "check valve optional: 'may be a check valve', 'in embodiments where present'"
+},
+{
+"publication_number": "US-12423298-B2",
+"verdict": "supported",
+"reason": "scan target selected with group similarity '>= reference value' = excludes below threshold"
+},
+{
+"publication_number": "US-12424004-B2",
+"verdict": "unsupported_risk",
+"reason": "steganographic term only in background/prior-art reference"
+},
+{
+"publication_number": "US-12426321-B2",
+"verdict": "unsupported_risk",
+"reason": "fill layer is required gate-electrode component"
+},
+{
+"publication_number": "US-12444694-B2",
+"verdict": "unsupported_risk",
+"reason": "encapsulant described as deposited/present"
+},
+{
+"publication_number": "US-12446300-B2",
+"verdict": "unsupported_risk",
+"reason": "silicide regions described as present/required"
+},
+{
+"publication_number": "US-12449412-B2",
+"verdict": "supported",
+"reason": "spec removes 'substantially all extraneous water'; release-resistant water 'the only water measured'"
+},
+{
+"publication_number": "US-12450352-B2",
+"verdict": "unsupported_risk",
+"reason": "first and second data sources required; no exclusion basis"
+},
+{
+"publication_number": "US-12454122-B2",
+"verdict": "supported",
+"reason": "balancing layer 'may comprise cellulose or lignocellulosic' = optional/alternative"
+},
+{
+"publication_number": "US-12457609-B2",
+"verdict": "unsupported_risk",
+"reason": "5G frame/PUSCH boilerplate background"
+},
+{
+"publication_number": "US-12469331-B2",
+"verdict": "supported",
+"reason": "irradiation to 'second region outside... central visual field' affirmatively excludes it"
+},
+{
+"publication_number": "US-12469745-B2",
+"verdict": "supported",
+"reason": "Santarus-style disadvantage: 'barrier layers increase contact resistance'"
+},
+{
+"publication_number": "US-12474251-B2",
+"verdict": "unsupported_risk",
+"reason": "counterstain signal used as required part of ratio; no clear exclusion"
+},
+{
+"publication_number": "US-12475608-B2",
+"verdict": "unsupported_risk",
+"reason": "pixels/ML models are required/functional; no absence"
+},
+{
+"publication_number": "US-12477873-B2",
+"verdict": "unsupported_risk",
+"reason": "layer stack is required structure"
+},
+{
+"publication_number": "US-12481449-B2",
+"verdict": "unsupported_risk",
+"reason": "first set of pointers required in tree structure"
+},
+{
+"publication_number": "US-12482655-B2",
+"verdict": "supported",
+"reason": "opening area has openings only (no device features), vs main pattern area with features = region free of features"
+},
+{
+"publication_number": "US-12484244-B2",
+"verdict": "unsupported_risk",
+"reason": "p-region is required structural feature"
+},
+{
+"publication_number": "US-12484913-B2",
+"verdict": "unsupported_risk",
+"reason": "femur bone is required surgical context"
+},
+{
+"publication_number": "US-12485622-B2",
+"verdict": "supported",
+"reason": "intermediate joint uses friction-stir, 'end joint includes a fastening member' = intermediate free of fastening member"
+},
+{
+"publication_number": "US-12487700-B2",
+"verdict": "unsupported_risk",
+"reason": "touch areas required; second obj excerpt empty"
+},
+{
+"publication_number": "US-12487740-B2",
+"verdict": "unsupported_risk",
+"reason": "data collections required in hierarchical dataset"
+},
+{
+"publication_number": "US-12488371-B2",
+"verdict": "supported",
+"reason": "spec: user provides known scent to 'remove the known scent to identify the unknown scent'"
+},
+{
+"publication_number": "US-12490545-B2",
+"verdict": "unsupported_risk",
+"reason": "dielectric films are required structural layers"
+},
+{
+"publication_number": "US-12492037-B2",
+"verdict": "unsupported_risk",
+"reason": "adhesive receiving areas required for closed configurations"
+},
+{
+"publication_number": "US-12496768-B2",
+"verdict": "unsupported_risk",
+"reason": "woven material required; described as present in matrix"
+},
+{
+"publication_number": "US-12502109-B2",
+"verdict": "unsupported_risk",
+"reason": "only background on contamination sources; no described contaminant-free portion embodiment"
+},
+{
+"publication_number": "US-12504542-B2",
+"verdict": "unsupported_risk",
+"reason": "selecting best GNSS antenna is not an affirmative exclusion of a feature"
+},
+{
+"publication_number": "US-12505475-B2",
+"verdict": "supported",
+"reason": "on failure, verify with second input for the operation and first input for remaining = first input excluded for that op"
+},
+{
+"publication_number": "US-12508592-B2",
+"verdict": "supported",
+"reason": "adhesive alternative: 'with an adhesive or other connection material or device'"
+},
+{
+"publication_number": "US-12512326-B2",
+"verdict": "unsupported_risk",
+"reason": "excerpt covers dielectric/metal materials, not polysilicon material exclusion"
+},
+{
+"publication_number": "US-12514708-B2",
+"verdict": "supported",
+"reason": "'closed surface on medial side' vs 'porous formation on lateral side' = medial free of porous formation"
+},
+{
+"publication_number": "US-12526250-B2",
+"verdict": "unsupported_risk",
+"reason": "content items are functional email payload; no absence"
+},
+{
+"publication_number": "US-12529388-B2",
+"verdict": "unsupported_risk",
+"reason": "determination-engine-running is required condition"
+},
+{
+"publication_number": "US-12530137-B2",
+"verdict": "unsupported_risk",
+"reason": "target partition is required object; no exclusion basis"
+},
+{
+"publication_number": "US-12534208-B2",
+"verdict": "unsupported_risk",
+"reason": "slot plate is required structural feature"
+},
+{
+"publication_number": "US-12538490-B2",
+"verdict": "supported",
+"reason": "disadvantage of 'continuous trap layer' (charge spreading/degradation); invention is confined trap layer"
+},
+{
+"publication_number": "US-12538609-B2",
+"verdict": "unsupported_risk",
+"reason": "repair contacts described as electrically connected/required"
+},
+{
+"publication_number": "US-12542076-B2",
+"verdict": "supported",
+"reason": "spec expressly: 'bending portion is absent of the second back film'"
+},
+{
+"publication_number": "US-12543307-B2",
+"verdict": "supported",
+"reason": "gate dielectric over 'portions of si channel not horizontally covered by sige' = regions free of sige"
+},
+{
+"publication_number": "US-12545466-B2",
+"verdict": "supported",
+"reason": "void area expressly 'absent of the at least one item'"
+},
+{
+"publication_number": "US-12547978-B2",
+"verdict": "supported",
+"reason": "items partitioned into disjoint target vs holdout subsets = target subset absent holdout items"
+},
+{
+"publication_number": "US-12551328-B2",
+"verdict": "unsupported_risk",
+"reason": "vessel walls are required anatomical context"
+},
+{
+"publication_number": "US-12555240-B2",
+"verdict": "unsupported_risk",
+"reason": "retinal layer segmentation is the invention's subject; no exclusion basis"
+},
+{
+"publication_number": "US-12560827-B2",
+"verdict": "unsupported_risk",
+"reason": "conductive material required in contact pad"
+},
+{
+"publication_number": "US-12566169-B2",
+"verdict": "supported",
+"reason": "disadvantage: 'ionic surfactants fail to provide such improved optical properties'; non-ionic alternative"
+},
+{
+"publication_number": "US-12568513-B2",
+"verdict": "unsupported_risk",
+"reason": "ranges/resource units functional; no exclusion basis"
+},
+{
+"publication_number": "US-12568802-B2",
+"verdict": "unsupported_risk",
+"reason": "liner material required lining undercut region"
+},
+{
+"publication_number": "US-12576425-B2",
+"verdict": "supported",
+"reason": "drying step removes liquid after replacement = surface free of hydrophilic liquid"
+},
+{
+"publication_number": "US-12578063-B2",
+"verdict": "unsupported_risk",
+"reason": "connection lines are required/background prior-art routing"
+},
+{
+"publication_number": "US-12578564-B2",
+"verdict": "unsupported_risk",
+"reason": "reflective units required and described as present"
+},
+{
+"publication_number": "US-12581400-B2",
+"verdict": "unsupported_risk",
+"reason": "network identifiers functional/required"
+},
+{
+"publication_number": "US-12585905-B2",
+"verdict": "unsupported_risk",
+"reason": "computer readable code is the extraction target; background"
+},
+{
+"publication_number": "US-12591547-B2",
+"verdict": "supported",
+"reason": "spec: temporary/default config objects 'may not be replicated'/'need not be replicated'"
+},
+{
+"publication_number": "US-12594397-B2",
+"verdict": "unsupported_risk",
+"reason": "ResMed boilerplate; flow of pressurised air required/background"
+},
+{
+"publication_number": "US-12594563-B2",
+"verdict": "supported",
+"reason": "spec expressly: 'front face of the inner piece does not have a protrusion'"
+},
+{
+"publication_number": "US-12602508-B1",
+"verdict": "unsupported_risk",
+"reason": "data fields required in account structure"
+},
+{
+"publication_number": "US-12602583-B2",
+"verdict": "supported",
+"reason": "reduced mode space = 'modes having a probability greater than threshold' = excludes below"
+},
+{
+"publication_number": "US-12603225-B2",
+"verdict": "unsupported_risk",
+"reason": "noise reduction insulating layer required/present; no described region without it"
+},
+{
+"publication_number": "US-12604676-B2",
+"verdict": "unsupported_risk",
+"reason": "protection layer described as formed/present"
+},
+{
+"publication_number": "US-12605044-B2",
+"verdict": "unsupported_risk",
+"reason": "colloid non-contact not shown; excerpt shows a gap for a different pair"
+},
+{
+"publication_number": "US-12607128-B2",
+"verdict": "unsupported_risk",
+"reason": "tension not discussed; excerpt is about thermal/heat transfer"
+},
+{
+"publication_number": "US-12607669-B2",
+"verdict": "unsupported_risk",
+"reason": "test pad connected to wires; overlap/non-overlap not distinguished in excerpt"
+},
+{
+"publication_number": "US-12609305-B2",
+"verdict": "unsupported_risk",
+"reason": "first material includes silicate; second material not shown to be silicate-free"
+},
+{
+"publication_number": "US-12609347-B2",
+"verdict": "unsupported_risk",
+"reason": "voltage converters are required component of battery pack"
+}
+],
+"tallies": {
+"supported": 33,
+"unsupported_risk": 60,
+"unclear": 0
+}
+}

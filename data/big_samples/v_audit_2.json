@@ -1,0 +1,39 @@
+{
+  "batch": "2",
+  "items": [
+    {
+      "publication_number": "US-12319464-B2",
+      "term": "compound bevel",
+      "verdict": "confirmed",
+      "rationale": "The word 'bevel' appears only in the claims (3 hits, all 'compound bevel'); the description and Summary describe only generic 'tapering of the outer surfaces of pockets' for mold release and 'contouring' of pocket walls, never a compound (multi-angle) bevel or any synonym/paraphrase of that concept, so the specific claimed concept is genuinely absent."
+    },
+    {
+      "publication_number": "US-12599032-B2",
+      "term": "electrode having a U-shape (capacitor electrode shape recited in claim 1 is not described anywhere in the spec; only the unrelated gate electrode is described as U-shaped)",
+      "verdict": "confirmed",
+      "rationale": "Every spec-body U-shape passage concerns the gate electrode of transistor 2140 ('the gate electrode of the gate 2122 may include a U-shaped structure'); the capacitor is described only as a MIM capacitor with bottom electrode 612, top electrode 614, and insulator 616 with no shape descriptor (no U-shape, cup, conformal, wrap, or similar), so the U-shaped capacitor-electrode concept appears only in the claims and is genuinely absent from the written description text."
+    },
+    {
+      "publication_number": "US-12442862-B2",
+      "term": "multiplexer (claimed comparator/AND-circuit/multiplexer/filter wiring topology is never described in the spec body text; \"multiplexer\" appears only once, in the reference-numeral glossary, with no supporting narrative)",
+      "verdict": "refuted",
+      "rationale": "The term appears verbatim in the specification's reference-numeral list ('405: AND circuit, 407: multiplexer'), which is part of the written description and counts as support under the operative definition; the complaint that the wiring topology lacks supporting narrative is an Ariad-substantive depth argument beyond this screen's scope."
+    },
+    {
+      "publication_number": "US-12433769-B2",
+      "term": "in-situ relocation plan / interbody access space",
+      "verdict": "refuted",
+      "rationale": "Both terms appear verbatim and repeatedly in the description body (8 and 44 pre-claims occurrences respectively), e.g. 'develop in-situ-forming instructions including an in-situ relocation plan based on the target alignment of the patients spine, an interbody access space, and a disc space between adjacent vertebra' and 'printing, in a third printing step, a third cage within or adjacent to the interbody access space'."
+    },
+    {
+      "publication_number": "US-12537967-B2",
+      "term": "de-normalization to recover 32-bit floating point data from 10-bit integer data",
+      "verdict": "refuted",
+      "rationale": "The description states near-verbatim that the decoder may 'perform the corresponding de-normalization (e.g., to recover 32-bit floating point data from 10-bit integer data)' and also describes the forward conversion ('the 32-bit floating point feature sequence is first normalized... Then x is converted into a 10-bit integer by multiplying 1023')."
+    }
+  ],
+  "tallies": {
+    "confirmed": 2,
+    "refuted": 3
+  }
+}

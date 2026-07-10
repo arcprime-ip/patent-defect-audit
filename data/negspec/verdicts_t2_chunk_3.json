@@ -1,0 +1,661 @@
+{
+ "chunk": 3,
+ "items": [
+  {
+   "index": 0,
+   "publication_number": "US-12318816-B2",
+   "excluded_term": "meltblown fibers",
+   "label": "supported",
+   "rationale": "Meltblown fibers listed as one optional alternative ('at least one of ... or any combination thereof'); pulp-only embodiments described."
+  },
+  {
+   "index": 1,
+   "publication_number": "US-12320873-B2",
+   "excluded_term": "an external magnetic field",
+   "label": "unsupported_risk",
+   "rationale": "External magnetic field is the measurand central to every described embodiment; no optionality or disadvantage discussed."
+  },
+  {
+   "index": 2,
+   "publication_number": "US-12327772-B2",
+   "excluded_term": "the cover adhesive \u00a7\u00a7 a cover adhesive",
+   "label": "unsupported_risk",
+   "rationale": "Cover adhesive appears only as a present, functional bonding element in the described package; no embodiment without it."
+  },
+  {
+   "index": 3,
+   "publication_number": "US-12329440-B2",
+   "excluded_term": "any plastic body",
+   "label": "unsupported_risk",
+   "rationale": "Plastic body is the core molded element of the described process; spec shows it only as required."
+  },
+  {
+   "index": 4,
+   "publication_number": "US-12329895-B2",
+   "excluded_term": "the lines of detachment",
+   "label": "supported",
+   "rationale": "Lines of detachment introduced with 'in some embodiments ... may comprise'; optional feature."
+  },
+  {
+   "index": 5,
+   "publication_number": "US-12335926-B2",
+   "excluded_term": "one or more intervals in time",
+   "label": "unsupported_risk",
+   "rationale": "The one or more intervals are a required determination step in every described method; no basis for exclusion."
+  },
+  {
+   "index": 6,
+   "publication_number": "US-12341437-B2",
+   "excluded_term": "the first area and the second",
+   "label": "unsupported_risk",
+   "rationale": "First/second/third areas are the required structural division of the described embodiment; presence only."
+  },
+  {
+   "index": 7,
+   "publication_number": "US-12342482-B2",
+   "excluded_term": "the housing",
+   "label": "unsupported_risk",
+   "rationale": "Housing is a required core element of the disclosed electronic device; only ever present."
+  },
+  {
+   "index": 8,
+   "publication_number": "US-12342996-B2",
+   "excluded_term": "protrusions",
+   "label": "supported",
+   "rationale": "Protrusions described with 'may include' / 'in some embodiments'; optional feature."
+  },
+  {
+   "index": 9,
+   "publication_number": "US-12344175-B2",
+   "excluded_term": "an adhesive",
+   "label": "supported",
+   "rationale": "Adhesive seal 'can be attached' \u2014 expressly optional addition to the steering column module."
+  },
+  {
+   "index": 10,
+   "publication_number": "US-12347764-B2",
+   "excluded_term": "any die-side bump structure in",
+   "label": "supported",
+   "rationale": "Spec gives express alternative: stress-relief structures 'alternatively ... electrically isolated' from structures overlapping die-side bump areas, and from bump structures."
+  },
+  {
+   "index": 11,
+   "publication_number": "US-12348134-B2",
+   "excluded_term": "receipt of the logic signal from",
+   "label": "supported",
+   "rationale": "Transition on receipt of the logic signal framed as an 'additional aspect may include'; alternative trigger (Voutcomp signal) also described."
+  },
+  {
+   "index": 12,
+   "publication_number": "US-12348561-B1",
+   "excluded_term": "the input prompt",
+   "label": "supported",
+   "rationale": "Spec determines 'whether any input prompt ... are included', contemplating absence; prompts framed as suspicious phishing features (disadvantage)."
+  },
+  {
+   "index": 13,
+   "publication_number": "US-12352918-B2",
+   "excluded_term": "the first magnetic field",
+   "label": "supported",
+   "rationale": "Spec itself uses the distinguishing phrase 'an external magnetic field other than the first magnetic field' \u2014 express differentiation language."
+  },
+  {
+   "index": 14,
+   "publication_number": "US-12356667-B2",
+   "excluded_term": "the base layer",
+   "label": "supported",
+   "rationale": "Spec expressly states SiGe 'does not form on the {111} facet' under selected epitaxy conditions \u2014 described absence."
+  },
+  {
+   "index": 15,
+   "publication_number": "US-12358194-B2",
+   "excluded_term": "the molding material",
+   "label": "unsupported_risk",
+   "rationale": "Molding material is a required encapsulation step in the described process; excerpts show only presence/background."
+  },
+  {
+   "index": 16,
+   "publication_number": "US-12361934-B2",
+   "excluded_term": "the target word",
+   "label": "supported",
+   "rationale": "Only 'a subset of n-grams ... include the target word' \u2014 plurality necessarily contains n-grams without the term."
+  },
+  {
+   "index": 17,
+   "publication_number": "US-12362233-B2",
+   "excluded_term": "the dielectric layer \u00a7\u00a7 the second dielectric layer",
+   "label": "unsupported_risk",
+   "rationale": "Weakest term (second dielectric layer) is a required deposited layer in the method; first term only 'may include'. Judged by weakest: presence-only."
+  },
+  {
+   "index": 18,
+   "publication_number": "US-12363770-B2",
+   "excluded_term": "a new radio",
+   "label": "unsupported_risk",
+   "rationale": "New radio (NR) is the operating context of the entire disclosure (IAB in NR); no embodiment without it."
+  },
+  {
+   "index": 19,
+   "publication_number": "US-12372717-B2",
+   "excluded_term": "the metal silicide layer contacting",
+   "label": "unsupported_risk",
+   "rationale": "Metal silicide layer contacting the waveguide core is the central inventive element in every aspect; required."
+  },
+  {
+   "index": 20,
+   "publication_number": "US-12373460-B2",
+   "excluded_term": "errors",
+   "label": "supported",
+   "rationale": "Errors expressly discussed as a disadvantage (inconsistencies, PPO entries); invention validates/corrects to avoid them."
+  },
+  {
+   "index": 21,
+   "publication_number": "US-12374734-B2",
+   "excluded_term": "contact with the swelling compensation member",
+   "label": "supported",
+   "rationale": "Described arrangement places swelling compensation member inside the housing and cooling member on the outermost surface \u2014 embodiment without the contact."
+  },
+  {
+   "index": 22,
+   "publication_number": "US-12375686-B2",
+   "excluded_term": "the mpm candidate among the intra",
+   "label": "supported",
+   "rationale": "Spec decodes information indicating 'whether an mpm candidate ... exists', expressly contemplating the absence case."
+  },
+  {
+   "index": 23,
+   "publication_number": "US-12375850-B2",
+   "excluded_term": "the second voice input and comprising",
+   "label": "supported",
+   "rationale": "'In some implementations, the second request includes an audio recording of the voice input' \u2014 inclusion is optional, other implementations lack it."
+  },
+  {
+   "index": 24,
+   "publication_number": "US-12376352-B2",
+   "excluded_term": "the top source",
+   "label": "unsupported_risk",
+   "rationale": "Top source/drain regions are required elements formed in every described embodiment; presence only."
+  },
+  {
+   "index": 25,
+   "publication_number": "US-12376899-B2",
+   "excluded_term": "engagement of the end effector assembly",
+   "label": "supported",
+   "rationale": "Lock/release mechanism described in locked condition prior to engagement \u2014 state without engagement is disclosed."
+  },
+  {
+   "index": 26,
+   "publication_number": "US-12380394-B2",
+   "excluded_term": "location data points present in",
+   "label": "unsupported_risk",
+   "rationale": "Location data points are the required input of the clustering method; no absence or optionality described."
+  },
+  {
+   "index": 27,
+   "publication_number": "US-12381224-B2",
+   "excluded_term": "the ratio of the center region",
+   "label": "supported",
+   "rationale": "Ratios stated with 'may have' plus bounded ranges (90% or more center, 3% or less sliding) \u2014 optional/bounded characterization supports the limit."
+  },
+  {
+   "index": 28,
+   "publication_number": "US-12382687-B2",
+   "excluded_term": "the shielding layer",
+   "label": "unsupported_risk",
+   "rationale": "Shielding layer is a required element of every recited structure; presence only."
+  },
+  {
+   "index": 29,
+   "publication_number": "US-12389782-B2",
+   "excluded_term": "the trench pattern",
+   "label": "supported",
+   "rationale": "Spec expressly places the buffer layer above the dams 'except for the trench pattern' \u2014 described absence in the excluded region."
+  },
+  {
+   "index": 30,
+   "publication_number": "US-12392961-B2",
+   "excluded_term": "contact with the first dielectric fill",
+   "label": "unsupported_risk",
+   "rationale": "Excerpts show 'contact with' only in unrelated contexts (photonic die, seed layer); no support for excluding contact with the first dielectric fill."
+  },
+  {
+   "index": 31,
+   "publication_number": "US-12393853-B2",
+   "excluded_term": "one or more among the",
+   "label": "unsupported_risk",
+   "rationale": "'One or more' appears only in generic boilerplate usages unrelated to any exclusion."
+  },
+  {
+   "index": 32,
+   "publication_number": "US-12394734-B2",
+   "excluded_term": "the first dielectric material zones",
+   "label": "unsupported_risk",
+   "rationale": "First dielectric material zones are required recited elements formed in every embodiment; presence only."
+  },
+  {
+   "index": 33,
+   "publication_number": "US-12394800-B2",
+   "excluded_term": "the welded point",
+   "label": "supported",
+   "rationale": "Spec expressly states current pass/electrical connection 'is implemented only by the welded point' \u2014 exclusive language supporting the negative limitation."
+  },
+  {
+   "index": 34,
+   "publication_number": "US-12397489-B2",
+   "excluded_term": "solvent",
+   "label": "supported",
+   "rationale": "Spec expressly calls the solvent wash 'an optional solvent'; additives also framed as optional."
+  },
+  {
+   "index": 35,
+   "publication_number": "US-12400684-B2",
+   "excluded_term": "the sound",
+   "label": "supported",
+   "rationale": "Entire disclosure is directed to removing the sounds from the video \u2014 sound framed as unwanted, removal described."
+  },
+  {
+   "index": 36,
+   "publication_number": "US-12402787-B2",
+   "excluded_term": "a groove arranged to accommodate",
+   "label": "unsupported_risk",
+   "rationale": "Every described obturator comprises the longitudinal groove; groove never optional or disadvantageous where the obturator is present."
+  },
+  {
+   "index": 37,
+   "publication_number": "US-12405529-B2",
+   "excluded_term": "openings",
+   "label": "unsupported_risk",
+   "rationale": "Openings are always formed in the mask layer (only the formation mechanism varies); no embodiment without openings."
+  },
+  {
+   "index": 38,
+   "publication_number": "US-12406214-B2",
+   "excluded_term": "at least one milestone stage described",
+   "label": "unsupported_risk",
+   "rationale": "Schedule data 'includes at least one event stage and at least one milestone stage' \u2014 milestone stage required; presence only."
+  },
+  {
+   "index": 39,
+   "publication_number": "US-12406648-B2",
+   "excluded_term": "the attenuation coating and is defined",
+   "label": "supported",
+   "rationale": "Partial coverage expressly described: first portion of the exposed surface formed by the body, only second portion by the attenuation coating; coating applied to lower edge portion only."
+  },
+  {
+   "index": 40,
+   "publication_number": "US-12409621-B2",
+   "excluded_term": "the noise-absorbing agent",
+   "label": "supported",
+   "rationale": "Spec expressly finds noise-absorbing agent 'hinders the fastening' \u2014 disadvantage discussed."
+  },
+  {
+   "index": 41,
+   "publication_number": "US-12411358-B2",
+   "excluded_term": "the locking formation of the lens",
+   "label": "supported",
+   "rationale": "Locking formation appears via 'in some embodiments' / 'in this embodiment' \u2014 optional, embodiment-specific feature."
+  },
+  {
+   "index": 42,
+   "publication_number": "US-12414852-B2",
+   "excluded_term": "the attachment member",
+   "label": "supported",
+   "rationale": "Attachment member expressly 'detachable and attachable' from the hollow body \u2014 state without it attached is described."
+  },
+  {
+   "index": 43,
+   "publication_number": "US-12427035-B2",
+   "excluded_term": "the open-cell metal foam being disposed",
+   "label": "supported",
+   "rationale": "Graft window lined with open-cell metal foam only 'in one embodiment' \u2014 other embodiments lack it."
+  },
+  {
+   "index": 44,
+   "publication_number": "US-12429971-B2",
+   "excluded_term": "viscoelastic material",
+   "label": "unsupported_risk",
+   "rationale": "Viscoelastic material described as the functional component enabling the phasic response; no optionality or drawback framing supporting exclusion."
+  },
+  {
+   "index": 45,
+   "publication_number": "US-12436102-B2",
+   "excluded_term": "an angle-limiting filter that limits",
+   "label": "unclear",
+   "rationale": "Angle-limiting filter described only at the first light-receiving unit; whether its absence at the second unit is disclosed or mere silence cannot be resolved from the excerpts."
+  },
+  {
+   "index": 46,
+   "publication_number": "US-12437646-B2",
+   "excluded_term": "a bsm",
+   "label": "unsupported_risk",
+   "rationale": "BSMs are the foundational data source of the invention (ground-truth basis); required/background only."
+  },
+  {
+   "index": 47,
+   "publication_number": "US-12441082-B2",
+   "excluded_term": "plasticizers",
+   "label": "supported",
+   "rationale": "PVC 'may be provided with plasticizers' in low amounts \u2014 expressly optional additive."
+  },
+  {
+   "index": 48,
+   "publication_number": "US-12443848-B2",
+   "excluded_term": "modulated data signals",
+   "label": "supported",
+   "rationale": "Spec expressly defines computer-readable storage media as 'not transmission media such as modulated data signals' \u2014 explicit carve-out."
+  },
+  {
+   "index": 49,
+   "publication_number": "US-12444669-B2",
+   "excluded_term": "the upper layer",
+   "label": "unsupported_risk",
+   "rationale": "Upper layer is a required provided layer in the method; described only as present in grooves and on the floating pad."
+  },
+  {
+   "index": 50,
+   "publication_number": "US-12444706-B2",
+   "excluded_term": "vertical sidewalls",
+   "label": "supported",
+   "rationale": "Die connectors 'may be solder free and have substantially vertical sidewalls' \u2014 feature framed as optional ('may')."
+  },
+  {
+   "index": 51,
+   "publication_number": "US-12449995-B2",
+   "excluded_term": "the excess read batches",
+   "label": "unsupported_risk",
+   "rationale": "Excess read batches are the central scheduled quantity of the invention; described as required, not excluded."
+  },
+  {
+   "index": 52,
+   "publication_number": "US-12454091-B2",
+   "excluded_term": "the tapered region",
+   "label": "unsupported_risk",
+   "rationale": "Tapered region is a required feature of the intermediate molded body in the described embodiments; presence only."
+  },
+  {
+   "index": 53,
+   "publication_number": "US-12456587-B2",
+   "excluded_term": "morpholine",
+   "label": "supported",
+   "rationale": "Morpholine is one example in an express list of alternative amines \u2014 alternatives support its exclusion."
+  },
+  {
+   "index": 54,
+   "publication_number": "US-12457188-B2",
+   "excluded_term": "at least one first social message",
+   "label": "unsupported_risk",
+   "rationale": "First social message is required for the described selection operation; no embodiment without it."
+  },
+  {
+   "index": 55,
+   "publication_number": "US-12457774-B2",
+   "excluded_term": "the metal layer",
+   "label": "unsupported_risk",
+   "rationale": "Scavenging metal layer deposition is a required method step in the described embodiments; presence only."
+  },
+  {
+   "index": 56,
+   "publication_number": "US-12463416-B2",
+   "excluded_term": "a control signal over the",
+   "label": "unsupported_risk",
+   "rationale": "Power controller is expressly configured to generate the control signal over the conductors \u2014 required function, never absent."
+  },
+  {
+   "index": 57,
+   "publication_number": "US-12477811-B2",
+   "excluded_term": "lanthanum",
+   "label": "supported",
+   "rationale": "Lanthanum oxide is one of listed alternatives (yttrium/aluminum oxide) and the first dipole layer is 'selectively removed' from the second region \u2014 alternatives plus described removal."
+  },
+  {
+   "index": 58,
+   "publication_number": "US-12481053-B2",
+   "excluded_term": "gps",
+   "label": "supported",
+   "rationale": "Invention is expressly directed to positioning in 'GPS-denied environments' \u2014 operation without GPS is the disclosed premise."
+  },
+  {
+   "index": 59,
+   "publication_number": "US-12484323-B2",
+   "excluded_term": "a semiconductor substrate \u00a7\u00a7 the encapsulant",
+   "label": "unsupported_risk",
+   "rationale": "Weakest term ('a semiconductor substrate') has no supporting excerpts at all; encapsulant term shows presence only."
+  },
+  {
+   "index": 60,
+   "publication_number": "US-12485367-B2",
+   "excluded_term": "holes",
+   "label": "unsupported_risk",
+   "rationale": "Holes described as present and beneficial in the upper surface; absence elsewhere is mere silence."
+  },
+  {
+   "index": 61,
+   "publication_number": "US-12486044-B2",
+   "excluded_term": "any one or more of",
+   "label": "unsupported_risk",
+   "rationale": "'Any one or more of' appears only in generic listing boilerplate unrelated to an exclusion."
+  },
+  {
+   "index": 62,
+   "publication_number": "US-12488840-B2",
+   "excluded_term": "the first sub-memory region \u00a7\u00a7 the fourth sub-memory region",
+   "label": "unsupported_risk",
+   "rationale": "First and fourth sub-memory regions are required recited elements of the memory and controller processing; presence only."
+  },
+  {
+   "index": 63,
+   "publication_number": "US-12488865-B1",
+   "excluded_term": "a patient",
+   "label": "unsupported_risk",
+   "rationale": "Patient is central/background to the prescription-cost invention; nothing supports excluding a patient."
+  },
+  {
+   "index": 64,
+   "publication_number": "US-12489775-B1",
+   "excluded_term": "the first network activity",
+   "label": "supported",
+   "rationale": "Invention expressly determines 'actions to prevent the first network activity from impacting future network activities' \u2014 prevention/exclusion is the disclosed purpose."
+  },
+  {
+   "index": 65,
+   "publication_number": "US-12491987-B2",
+   "excluded_term": "any hollow or recessed portion",
+   "label": "supported",
+   "rationale": "Spec expressly recites 'the root or the body does not comprise a hollow or recessed portion' as an optional characteristic."
+  },
+  {
+   "index": 66,
+   "publication_number": "US-12495405-B2",
+   "excluded_term": "said intermodulation distortion",
+   "label": "supported",
+   "rationale": "Intermodulation distortion framed as the degradation to be avoided (degrades receiver sensitivity); method selects bands using IMD values to avoid it."
+  },
+  {
+   "index": 67,
+   "publication_number": "US-12496778-B2",
+   "excluded_term": "any heat transfer elements",
+   "label": "supported",
+   "rationale": "Nozzle or body 'may comprise one or more heat transfer elements' \u2014 expressly optional feature."
+  },
+  {
+   "index": 68,
+   "publication_number": "US-12499648-B2",
+   "excluded_term": "the second dictionary from selection candidates",
+   "label": "supported",
+   "rationale": "Second dictionary selected only 'at a frequency corresponding to the tracking mode' and expressly 'different from' the first \u2014 selection sometimes omits it."
+  },
+  {
+   "index": 69,
+   "publication_number": "US-12502290-B2",
+   "excluded_term": "the stent end covering",
+   "label": "supported",
+   "rationale": "Stent end covering 'disposed at one of the first and second ends' \u2014 alternative placement leaves the other end uncovered."
+  },
+  {
+   "index": 70,
+   "publication_number": "US-12510754-B2",
+   "excluded_term": "areas of the first planar major \u00a7\u00a7 an area of the first major",
+   "label": "unsupported_risk",
+   "rationale": "Weakest term ('areas of the first planar major') has no supporting excerpts; remaining excerpt is generic variability language."
+  },
+  {
+   "index": 71,
+   "publication_number": "US-12511013-B2",
+   "excluded_term": "an icon corresponding to the first",
+   "label": "unsupported_risk",
+   "rationale": "Folder always includes 'at least one icon corresponding to at least one application' \u2014 icon presence required throughout."
+  },
+  {
+   "index": 72,
+   "publication_number": "US-12513425-B2",
+   "excluded_term": "the pixel values estimated by",
+   "label": "supported",
+   "rationale": "Binning circuit generates the second image by summing actual phase-difference and color pixel values \u2014 a described operation that does not use the estimated pixel values."
+  },
+  {
+   "index": 73,
+   "publication_number": "US-12514649-B2",
+   "excluded_term": "fiducial markers trackable by the tracking",
+   "label": "supported",
+   "rationale": "Spec expressly states the landmark 'is absent of fiducial markers trackable by the tracking system' \u2014 explicit absence language."
+  },
+  {
+   "index": 74,
+   "publication_number": "US-12528696-B2",
+   "excluded_term": "residual strain",
+   "label": "supported",
+   "rationale": "Both strained and relaxed states described: layer 'may relax ... by releasing residual strain' vs. 'may remain strained' \u2014 embodiments without residual strain disclosed."
+  },
+  {
+   "index": 75,
+   "publication_number": "US-12533168-B2",
+   "excluded_term": "the instrument",
+   "label": "unsupported_risk",
+   "rationale": "Instrument is a required element of the recited system (bone plate + instrument); presence only."
+  },
+  {
+   "index": 76,
+   "publication_number": "US-12539712-B2",
+   "excluded_term": "ink",
+   "label": "supported",
+   "rationale": "'Ink or varnish' recited throughout as express alternatives \u2014 varnish-only embodiments support excluding ink."
+  },
+  {
+   "index": 77,
+   "publication_number": "US-12544893-B2",
+   "excluded_term": "a feed of the compressed air \u00a7\u00a7 all air that has flowed through \u00a7\u00a7 any and all pivotal motion to",
+   "label": "unsupported_risk",
+   "rationale": "Two of three flagged terms have empty excerpts and the third excerpt does not even discuss compressed-air feed; judged by weakest: no support."
+  },
+  {
+   "index": 78,
+   "publication_number": "US-12548759-B2",
+   "excluded_term": "a negative electrode active material",
+   "label": "unsupported_risk",
+   "rationale": "Negative electrode active material appears only in background description of typical lithium-ion batteries as a required component."
+  },
+  {
+   "index": 79,
+   "publication_number": "US-12556762-B2",
+   "excluded_term": "the tuning data for the given",
+   "label": "unsupported_risk",
+   "rationale": "Tuning data is the required reported data of the described system; excerpts show only presence/background."
+  },
+  {
+   "index": 80,
+   "publication_number": "US-12557322-B2",
+   "excluded_term": "the p-region",
+   "label": "unclear",
+   "rationale": "P-region is required, and its recited locations ('below at least one of: source, gate, gate-drain area') omit the drain \u2014 whether that omission supports a positional exclusion is not resolvable from the excerpts."
+  },
+  {
+   "index": 81,
+   "publication_number": "US-12560883-B2",
+   "excluded_term": "the first image bearer and including",
+   "label": "supported",
+   "rationale": "Spec expressly recites the second image bearer as 'different from the first image bearer' \u2014 the distinguishing language is disclosed."
+  },
+  {
+   "index": 82,
+   "publication_number": "US-12561499-B1",
+   "excluded_term": "non-manifold edges",
+   "label": "supported",
+   "rationale": "Non-manifold edges expressly framed as defects that 'obstruct 3-D processing' and are detected and repaired \u2014 disadvantage plus removal."
+  },
+  {
+   "index": 83,
+   "publication_number": "US-12562391-B2",
+   "excluded_term": "noble metal catalytically active material",
+   "label": "supported",
+   "rationale": "Spec describes ionomer coating that 'prevents the catalytic material ... noble metal, from coming into direct contact' with carbon \u2014 described prevention/separation."
+  },
+  {
+   "index": 84,
+   "publication_number": "US-12562948-B2",
+   "excluded_term": "the plurality of first pilot arrangement",
+   "label": "unsupported_risk",
+   "rationale": "Excerpts discuss fading, carrier aggregation, and phase noise; the first pilot arrangement never appears in a context supporting exclusion."
+  },
+  {
+   "index": 85,
+   "publication_number": "US-12566435-B2",
+   "excluded_term": "a skip connection",
+   "label": "unsupported_risk",
+   "rationale": "Skip connection is a required architectural element in every illustrative embodiment; presence only."
+  },
+  {
+   "index": 86,
+   "publication_number": "US-12576395-B2",
+   "excluded_term": "any platinum group metal",
+   "label": "unclear",
+   "rationale": "'A portion or all' of the PGM deposited with concentration gradients suggests variable loading, but excerpts never describe a PGM-free zone; support for excluding any PGM cannot be resolved."
+  },
+  {
+   "index": 87,
+   "publication_number": "US-12581860-B2",
+   "excluded_term": "the first groove forming region",
+   "label": "unsupported_risk",
+   "rationale": "First groove forming region is a definitional/required region of the described etching method; presence only."
+  },
+  {
+   "index": 88,
+   "publication_number": "US-12588298-B2",
+   "excluded_term": "alo x",
+   "label": "supported",
+   "rationale": "Second AlOx layer is expressly sacrificial and removed from the front surface \u2014 described absence in the resulting structure."
+  },
+  {
+   "index": 89,
+   "publication_number": "US-12594549-B2",
+   "excluded_term": "parting line flash",
+   "label": "supported",
+   "rationale": "Parting line flash framed as an unwanted mold artifact and expressly 'removed at least in part in a deflashing process' \u2014 disadvantage plus removal."
+  },
+  {
+   "index": 90,
+   "publication_number": "US-12596458-B2",
+   "excluded_term": "the distal end",
+   "label": "supported",
+   "rationale": "Spec expressly describes 'an end opposite the distal end' and portions beyond the distal end ('not only the distal end but also a portion adjacent') \u2014 non-distal regions disclosed."
+  },
+  {
+   "index": 91,
+   "publication_number": "US-12600287-B2",
+   "excluded_term": "any locking member",
+   "label": "supported",
+   "rationale": "Locking member introduced only via 'in one example, the system includes a locking member' \u2014 example-specific, other examples lack it."
+  },
+  {
+   "index": 92,
+   "publication_number": "US-12602651-B2",
+   "excluded_term": "the first type of goods",
+   "label": "unsupported_risk",
+   "rationale": "First type of goods is required in the described inventory area; its absence elsewhere is mere silence."
+  }
+ ],
+ "tallies": {
+  "supported": 48,
+  "unsupported_risk": 42,
+  "unclear": 3
+ }
+}

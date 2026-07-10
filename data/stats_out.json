@@ -1,0 +1,117 @@
+{
+  "precision": {
+    "closed": {
+      "true": [
+        16.0,
+        10.095,
+        24.42
+      ],
+      "true_def": [
+        49.0,
+        39.422,
+        58.652
+      ]
+    },
+    "ipxl": {
+      "true": [
+        0.0,
+        0,
+        3.699
+      ],
+      "true_def": [
+        2.0,
+        0.55,
+        7.001
+      ]
+    },
+    "negative": {
+      "true": [
+        62.0,
+        52.21,
+        70.903
+      ],
+      "true_def": [
+        93.0,
+        86.25,
+        96.568
+      ]
+    },
+    "exemplary": {
+      "true": [
+        34.0,
+        25.461,
+        43.722
+      ],
+      "true_def": [
+        36.0,
+        27.271,
+        45.765
+      ]
+    },
+    "whereby": {
+      "true": [
+        53.0,
+        43.289,
+        62.489
+      ],
+      "true_def": [
+        79.0,
+        70.02,
+        85.834
+      ]
+    },
+    "adapted": {
+      "true": [
+        13.0,
+        7.757,
+        20.981
+      ],
+      "true_def": [
+        76.0,
+        66.767,
+        83.309
+      ]
+    },
+    "brand": {
+      "true": [
+        17.0,
+        10.893,
+        25.548
+      ],
+      "true_def": [
+        26.0,
+        18.405,
+        35.371
+      ]
+    }
+  },
+  "divided_clear_ci": [
+    1.6,
+    0.813,
+    3.125
+  ],
+  "divided_clearposs_ci": [
+    4.0,
+    2.604,
+    6.097
+  ],
+  "two_pass_min_rule": {
+    "precisions_used": {
+      "negative_strict": 0.49,
+      "whereby_true_def": 0.59,
+      "adapted_true_def": 0.49,
+      "closed_strict": 0.16,
+      "brand_strict": 0.14
+    },
+    "floors_pct": {
+      "negative": 0.41,
+      "whereby": 0.64,
+      "adapted": 1.12,
+      "closed": 0.02,
+      "brand": 0.003,
+      "exemplary": 0.1,
+      "headline_floor": 13.8
+    }
+  },
+  "note": "Published floors use the harsher of two adjudication passes (see two_pass_min_rule). Pass-1-only floors were superseded 2026-07-03."
+}

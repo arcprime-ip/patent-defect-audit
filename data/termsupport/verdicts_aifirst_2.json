@@ -1,0 +1,182 @@
+{
+  "batch": 2,
+  "items": [
+    {
+      "publication_number": "US-12457864-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12586926-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12436695-B1",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12563937-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12591014-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12325236-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12539639-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12437270-B2",
+      "verdict": "term_unsupported",
+      "term": "calling state system",
+      "note": "Claim 1 recites 'a calling state system configured with recording and transcription capability' and registration 'as event listener with a calendar event'. Spec describes the meeting/recording/transcription functions but contains no 'calling state' system (0 hits, no synonym/component described) and no 'listener' anywhere. Widget patching system and round robin distribution are anchored; these two terms are not."
+    },
+    {
+      "publication_number": "US-12350671-B2",
+      "verdict": "unclear",
+      "term": "well-reservoir pairs / plurality of reservoirs",
+      "note": "Claim 1 requires a plurality of reservoirs in respective flow communication with wells as 'well-reservoir pairs'. Spec discloses wells, carrier oil, plungers, manifold, gaskets, cradle, thermocycling; 'reservoir' appears once as a single alternative pumping source, not plural reservoirs paired with wells. Constituent terms are anchored, but the paired-plurality arrangement has at best arguable support; conservatively scored unclear."
+    },
+    {
+      "publication_number": "US-12323490-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12492673-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12467748-B2",
+      "verdict": "all_supported",
+      "note": "'camera arm assemblies' supported via reversible/foldable arms 16n carrying camera pods; folded vs open positions anchor extended/retracted limitation."
+    },
+    {
+      "publication_number": "US-12339074-B1",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12515262-B2",
+      "verdict": "all_supported",
+      "note": "'actuator' anchored by movable sleeve 340/640; recess portions = recesses 315A-C; protrusion = detents/pins/projections."
+    },
+    {
+      "publication_number": "US-12580213-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12500427-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12487565-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12557109-B2",
+      "verdict": "all_supported",
+      "note": "'unused CG occasion' anchored via CGO discussion and signals indicating CGOs not used for uplink transmission plus bitmap disclosure."
+    },
+    {
+      "publication_number": "US-12590785-B1",
+      "verdict": "all_supported",
+      "note": "'pin magnet' and 'target nail' anchored by embedded magnets in target pins and pins embodying sharp nails."
+    },
+    {
+      "publication_number": "US-12322412-B2",
+      "verdict": "all_supported",
+      "note": "volume/time-interval indicators anchored by displayed information 1030/1031 indicating audio volume and time interval, colored to match the object."
+    },
+    {
+      "publication_number": "US-12584617-B2",
+      "verdict": "all_supported",
+      "note": "'retaining means' anchored by axis screw 128 about which housing rotates."
+    },
+    {
+      "publication_number": "US-12488448-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12376050-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12334725-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12400950-B2",
+      "verdict": "all_supported",
+      "note": "'nitride layer' anchored: first dielectric layer 312 includes SiN."
+    },
+    {
+      "publication_number": "US-12395091-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12588262-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12582811-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12530228-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12606059-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12514007-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12456029-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12348585-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12463362-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12563008-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12424124-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12375236-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12592284-B2",
+      "verdict": "all_supported"
+    },
+    {
+      "publication_number": "US-12436888-B2",
+      "verdict": "all_supported",
+      "note": "'routing topology'/'masked value' anchored: resources having a topology with multiple dimensions; mask values applied to address 104."
+    },
+    {
+      "publication_number": "US-12552248-B2",
+      "verdict": "all_supported"
+    }
+  ],
+  "tallies": {
+    "all_supported": 38,
+    "term_unsupported": 1,
+    "unclear": 1
+  }
+}

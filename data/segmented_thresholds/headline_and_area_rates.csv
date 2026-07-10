@@ -1,0 +1,11 @@
+area,n,unmatched,pct_flat311,pct_area_p90,pct_area_p95,headline_flat311,headline_area_p90,headline_area_p95
+TOTAL,235577,0,12.02,10.93,5.42,13.8,12.75,7.39
+computing_software,42498,0,14.22,11.16,5.68,,,
+telecom_networking,40892,0,7.44,7.85,3.7,,,
+mechanical_industrial,34630,0,13.45,10.0,5.11,,,
+instruments_optics_physics,34051,0,13.13,13.8,8.38,,,
+electrical_hardware,25195,0,9.95,11.65,3.58,,,
+semiconductors_memory,21061,0,8.5,13.97,6.89,,,
+transport_automotive,15972,0,11.56,12.45,6.07,,,
+medical_devices,15631,0,11.54,6.72,3.82,,,
+fintech_business,5647,0,37.95,12.8,5.06,,,

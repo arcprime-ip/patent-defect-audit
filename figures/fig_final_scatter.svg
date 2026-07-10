@@ -1,0 +1,110 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='780' height='520' viewBox='0 0 780 520'>
+<rect width='780' height='520' fill='#fcfcfb'/>
+<text x='28' y='34' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='18' font-weight='700' fill='#0b0b0b'>Two failure modes — and the danger zone where they meet</text>
+<rect x='376' y='64' width='229' height='251' fill='#fbe9e2'/>
+<text x='597' y='84' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' font-weight='700' fill='#c1121f' text-anchor='end'>DANGER ZONE</text>
+<text x='597' y='100' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='10.5' fill='#c1121f' text-anchor='end'>narrow claims + defect flags</text>
+<line x1='376' y1='64' x2='376' y2='432' stroke='#c1121f' stroke-dasharray='5 4' stroke-width='1.2'/>
+<line x1='70' y1='315' x2='605' y2='315' stroke='#c1121f' stroke-dasharray='5 4' stroke-width='1.2'/>
+<line x1='70' y1='64' x2='70' y2='432' stroke='#e8e7e2'/>
+<text x='70' y='450' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#8a897f' text-anchor='middle'>100</text>
+<line x1='146' y1='64' x2='146' y2='432' stroke='#e8e7e2'/>
+<line x1='223' y1='64' x2='223' y2='432' stroke='#e8e7e2'/>
+<text x='223' y='450' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#8a897f' text-anchor='middle'>150</text>
+<line x1='299' y1='64' x2='299' y2='432' stroke='#e8e7e2'/>
+<line x1='376' y1='64' x2='376' y2='432' stroke='#e8e7e2'/>
+<text x='376' y='450' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#8a897f' text-anchor='middle'>200</text>
+<line x1='452' y1='64' x2='452' y2='432' stroke='#e8e7e2'/>
+<line x1='529' y1='64' x2='529' y2='432' stroke='#e8e7e2'/>
+<text x='529' y='450' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#8a897f' text-anchor='middle'>250</text>
+<line x1='605' y1='64' x2='605' y2='432' stroke='#e8e7e2'/>
+<line x1='70' y1='432' x2='605' y2='432' stroke='#e8e7e2'/>
+<text x='62' y='436' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#8a897f' text-anchor='end'>0%</text>
+<line x1='70' y1='340' x2='605' y2='340' stroke='#e8e7e2'/>
+<text x='62' y='344' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#8a897f' text-anchor='end'>3%</text>
+<line x1='70' y1='248' x2='605' y2='248' stroke='#e8e7e2'/>
+<text x='62' y='252' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#8a897f' text-anchor='end'>6%</text>
+<line x1='70' y1='156' x2='605' y2='156' stroke='#e8e7e2'/>
+<text x='62' y='160' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#8a897f' text-anchor='end'>9%</text>
+<line x1='70' y1='64' x2='605' y2='64' stroke='#e8e7e2'/>
+<text x='62' y='68' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#8a897f' text-anchor='end'>12%</text>
+<circle cx='94.5' cy='418.2' r='5.0' fill='#1baf7a' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='105.5' y='422.2' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='600' fill='#0b0b0b'>Nvidia</text>
+<circle cx='186.2' cy='417.9' r='5.0' fill='#2a78d6' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='197.2' y='411.9' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='600' fill='#0b0b0b'>Meta</text>
+<circle cx='167.8' cy='427.1' r='9.8' fill='#1baf7a' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='183.6' y='439.1' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='600' fill='#0b0b0b'>Qualcomm</text>
+<circle cx='161.7' cy='396.4' r='5.0' fill='#008300' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='172.7' y='410.4' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='600' fill='#0b0b0b'>Ford</text>
+<circle cx='146.4' cy='420.3' r='5.0' fill='#1baf7a' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='157.4' y='412.3' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='600' fill='#0b0b0b'>SK Hynix</text>
+<circle cx='164.8' cy='425.9' r='7.0' fill='#1baf7a' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='177.8' y='439.9' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='600' fill='#0b0b0b'>Intel</text>
+<circle cx='186.2' cy='423.1' r='5.8' fill='#1baf7a' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='238.1' cy='423.7' r='5.0' fill='#4a3aa7' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='122.0' cy='364.8' r='5.0' fill='#1baf7a' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='262.6' cy='349.8' r='5.0' fill='#e87ba4' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='183.1' cy='425.3' r='7.7' fill='#2a78d6' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='196.8' y='419.3' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='600' fill='#0b0b0b'>Apple</text>
+<circle cx='128.1' cy='394.0' r='9.6' fill='#1baf7a' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='143.6' y='398.0' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-weight='600' fill='#0b0b0b'>TSMC</text>
+<circle cx='406.3' cy='408.7' r='5.0' fill='#e34948' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='262.6' cy='413.6' r='5.7' fill='#2a78d6' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='280.9' cy='382.6' r='5.0' fill='#e87ba4' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='198.4' cy='408.1' r='5.0' fill='#1baf7a' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='222.9' cy='411.5' r='6.3' fill='#eda100' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='244.3' cy='426.5' r='15.5' fill='#1baf7a' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='363.5' cy='417.3' r='5.0' fill='#e34948' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='259.5' cy='424.6' r='7.1' fill='#008300' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='299.3' cy='407.5' r='6.5' fill='#2a78d6' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='268.7' cy='402.9' r='7.7' fill='#2a78d6' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='323.7' cy='396.1' r='5.0' fill='#2a78d6' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='287.1' cy='251.1' r='5.0' fill='#e87ba4' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='298.1' y='263.1' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-style='italic' fill='#52514e' text-anchor='start'>Orthopedic device maker</text>
+<circle cx='271.8' cy='382.6' r='9.9' fill='#eda100' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='259.5' cy='421.3' r='5.0' fill='#4a3aa7' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='332.9' cy='413.9' r='6.4' fill='#2a78d6' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='424.6' cy='413.0' r='5.0' fill='#2a78d6' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='435.6' y='425.0' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-style='italic' fill='#52514e' text-anchor='start'>Enterprise software maker</text>
+<circle cx='287.1' cy='423.7' r='9.0' fill='#4a3aa7' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='222.9' cy='222.2' r='5.0' fill='#e87ba4' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='233.9' y='218.2' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-style='italic' fill='#52514e' text-anchor='start'>Surgical robotics maker</text>
+<circle cx='360.4' cy='409.0' r='5.0' fill='#008300' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='299.3' cy='416.1' r='5.7' fill='#eda100' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='320.7' cy='422.8' r='8.5' fill='#eda100' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='271.8' cy='421.0' r='5.3' fill='#4a3aa7' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='360.4' cy='406.9' r='5.0' fill='#008300' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='287.1' cy='335.1' r='5.0' fill='#008300' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='198.4' cy='92.5' r='5.9' fill='#4a3aa7' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='210.3' y='96.5' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-style='italic' fill='#52514e' text-anchor='start'>Telecom equipment maker</text>
+<circle cx='323.7' cy='413.6' r='8.0' fill='#008300' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<circle cx='427.7' cy='408.7' r='5.0' fill='#2a78d6' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='438.7' y='412.7' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-style='italic' fill='#52514e' text-anchor='start'>Enterprise software giant</text>
+<circle cx='522.5' cy='312.4' r='5.0' fill='#e34948' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='511.5' y='304.4' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-style='italic' fill='#52514e' text-anchor='end'>Payments network</text>
+<circle cx='528.6' cy='389.4' r='5.0' fill='#e34948' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='539.6' y='385.4' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-style='italic' fill='#52514e' text-anchor='start'>Global payments network</text>
+<circle cx='470.5' cy='425.3' r='5.0' fill='#e34948' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='481.5' y='419.3' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-style='italic' fill='#52514e' text-anchor='start'>Wall Street bank</text>
+<circle cx='559.1' cy='429.2' r='5.0' fill='#e34948' fill-opacity='0.78' stroke='#fcfcfb' stroke-width='2'/>
+<text x='570.1' y='433.2' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' font-style='italic' fill='#52514e' text-anchor='start'>Major U.S. bank</text>
+<text x='338' y='480' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#52514e' text-anchor='middle'>Median words in the broadest claim → (longer = narrower coverage)</text>
+<text x='20' y='248' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='12' fill='#52514e' transform='rotate(-90 20 248)' text-anchor='middle'>% of patents with a verified defect flag</text>
+<circle cx='623' cy='113' r='6' fill='#2a78d6'/>
+<text x='635' y='117' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>Software/Internet</text>
+<circle cx='623' cy='135' r='6' fill='#1baf7a'/>
+<text x='635' y='139' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>Semiconductors/Hardware</text>
+<circle cx='623' cy='157' r='6' fill='#e34948'/>
+<text x='635' y='161' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>Fintech/Financial</text>
+<circle cx='623' cy='179' r='6' fill='#eda100'/>
+<text x='635' y='183' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>Consumer Electronics</text>
+<circle cx='623' cy='201' r='6' fill='#008300'/>
+<text x='635' y='205' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>Automotive</text>
+<circle cx='623' cy='223' r='6' fill='#4a3aa7'/>
+<text x='635' y='227' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>Telecom/Networking</text>
+<circle cx='623' cy='245' r='6' fill='#e87ba4'/>
+<text x='635' y='249' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#52514e'>Medical Devices</text>
+<text x='623' y='278' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#8a897f'>Bubble area ∝ patents (140+).</text>
+<text x='623' y='292' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#8a897f'>Named = strong drafting.</text>
+<text x='28' y='506' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='11' fill='#8a897f'>Danger zone: median broadest claim over 200 words (beyond the asserted median of every technology area but fintech) AND verified defect-flag rate above 3.8% — double the market average.</text>
+</svg>

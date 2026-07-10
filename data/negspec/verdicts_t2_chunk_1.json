@@ -1,0 +1,422 @@
+{
+"chunk": 1,
+"items": [
+{
+"publication_number": "US-12325047-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12326417-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12326442-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12334420-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12349380-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12349957-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12351375-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12352587-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12354661-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12356675-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12360271-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12360850-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12360853-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12362079-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12362189-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12373651-B1",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12374797-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12376461-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12377508-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12379755-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12383201-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12384026-B1",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12389470-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12389576-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12393188-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12393934-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12399941-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12402535-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12406708-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12406974-B1",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12407917-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12415477-B1",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12415668-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12417006-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12417666-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12417888-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12417927-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12420518-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12424556-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12426284-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12427985-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12435877-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12436825-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12437108-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12439300-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12439753-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12442563-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12443622-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12443637-B1",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12455196-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12455651-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12459466-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12459541-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12461089-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12465532-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12467983-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12474607-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12475711-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12476109-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12485618-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12492661-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12494657-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12498588-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12499691-B1",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12500793-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12504261-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12506978-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12507140-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12508800-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12508889-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12511528-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12516714-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12518531-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12523391-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12524917-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12536995-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12539040-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12548860-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12550294-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12551327-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12554721-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12554821-B1",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12559011-B1",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12561126-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12562714-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12563728-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12563921-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12566690-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12567574-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12569697-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12575465-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12575927-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12576251-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12576966-B1",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12579093-B1",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12585295-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12586019-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12586727-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12588282-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12591089-B2",
+"verdict": "supported"
+},
+{
+"publication_number": "US-12594901-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12597767-B2",
+"verdict": "unsupported_risk"
+},
+{
+"publication_number": "US-12602732-B2",
+"verdict": "unsupported_risk"
+}
+],
+"tallies": {
+"supported": 30,
+"unsupported_risk": 73,
+"unclear": 0
+}
+}

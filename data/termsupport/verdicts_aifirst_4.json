@@ -1,0 +1,1190 @@
+{
+ "batch": 4,
+ "items": [
+  {
+   "i": 121,
+   "publication_number": "US-12339600-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "reuse identification information",
+     "support": "verbatim"
+    },
+    {
+     "term": "use information indicating a use state",
+     "support": "verbatim"
+    },
+    {
+     "term": "recycled item",
+     "support": "verbatim"
+    },
+    {
+     "term": "first/second/third areas of the storage device",
+     "support": "verbatim"
+    },
+    {
+     "term": "predetermined limit on updating",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Sole independent claim; every limiting term appears verbatim and repeatedly in the specification."
+  },
+  {
+   "i": 122,
+   "publication_number": "US-12344465-B2",
+   "claim": 13,
+   "terms": [
+    {
+     "term": "central shaft",
+     "support": "verbatim"
+    },
+    {
+     "term": "sleeve with torque-transmitting end",
+     "support": "verbatim"
+    },
+    {
+     "term": "connection plate",
+     "support": "verbatim"
+    },
+    {
+     "term": "retaining structure",
+     "support": "verbatim"
+    },
+    {
+     "term": "longitudinal axis movement limiting",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 13 (67 words) is broadest; its genus terms appear verbatim in a summary paragraph, and embodiments describe the same structures as boss/bushings characterized as concentric sleeves with a bushing access plate."
+  },
+  {
+   "i": 123,
+   "publication_number": "US-12556563-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "unsupervised learning methods",
+     "support": "verbatim"
+    },
+    {
+     "term": "network data communication flow records",
+     "support": "verbatim"
+    },
+    {
+     "term": "factor loading value",
+     "support": "verbatim"
+    },
+    {
+     "term": "distribution tests",
+     "support": "verbatim"
+    },
+    {
+     "term": "output cache",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 1 (185 words) broadest; all ranked-ensemble/factor-analysis terms anchored verbatim in the description."
+  },
+  {
+   "i": 124,
+   "publication_number": "US-12462141-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "extended Kalman filter method",
+     "support": "verbatim"
+    },
+    {
+     "term": "Kalman gain matrix",
+     "support": "verbatim"
+    },
+    {
+     "term": "Jacobian calculating hardware",
+     "support": "verbatim"
+    },
+    {
+     "term": "near memory / memory logic",
+     "support": "verbatim"
+    },
+    {
+     "term": "hyperbolic tangent activation function",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 1 (776 words, marginally shorter than method claim 4); reservoir-computing EKF hardware terms all appear verbatim throughout the description."
+  },
+  {
+   "i": 125,
+   "publication_number": "US-12587705-B2",
+   "claim": 10,
+   "terms": [
+    {
+     "term": "livestreaming audio processing",
+     "support": "verbatim"
+    },
+    {
+     "term": "audio processing apparatus",
+     "support": "verbatim"
+    },
+    {
+     "term": "different channels",
+     "support": "verbatim"
+    },
+    {
+     "term": "third audio data (audio data in the first terminal)",
+     "support": "verbatim"
+    },
+    {
+     "term": "first audio data recorded by the audio processing apparatus",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 10 (219 words) is broadest of three parallel independents; all channel/audio-data terms heavily anchored in the description."
+  },
+  {
+   "i": 126,
+   "publication_number": "US-12527011-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "electrode-insulator-electrode stack",
+     "support": "verbatim"
+    },
+    {
+     "term": "blind holes / columns in the substrate",
+     "support": "verbatim"
+    },
+    {
+     "term": "terminal portion of the bottom electrode",
+     "support": "verbatim"
+    },
+    {
+     "term": "dopant concentration of 1x10^18/cm3 or greater",
+     "support": "verbatim"
+    },
+    {
+     "term": "metallization layer facing a mounting substrate",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Sole independent claim; 3D-capacitor structural terms including the doping threshold appear verbatim in the description."
+  },
+  {
+   "i": 127,
+   "publication_number": "US-12462173-B2",
+   "claim": 10,
+   "terms": [
+    {
+     "term": "quantum oracle operator / oracle gates",
+     "support": "verbatim"
+    },
+    {
+     "term": "diffusion gates applying different diffusion operators",
+     "support": "verbatim"
+    },
+    {
+     "term": "unique non-zero proper subsets of the plurality of qubits",
+     "support": "verbatim"
+    },
+    {
+     "term": "measurement function generating a quantum computing result",
+     "support": "described"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 10 (193 words) broadest; the exact label 'measurement function' is absent but the spec repeatedly describes generating the quantum computing result from a measurement of the qubits, which supports it."
+  },
+  {
+   "i": 128,
+   "publication_number": "US-12443610-B2",
+   "claim": 11,
+   "terms": [
+    {
+     "term": "typeahead impression metric",
+     "support": "verbatim"
+    },
+    {
+     "term": "explicit query impression metric",
+     "support": "verbatim"
+    },
+    {
+     "term": "add-to-cart metric",
+     "support": "verbatim"
+    },
+    {
+     "term": "significance scores",
+     "support": "verbatim"
+    },
+    {
+     "term": "trending search queries",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Method claim 11 (555 words) is the broadest of three parallel independents; all engagement-metric terms anchored verbatim."
+  },
+  {
+   "i": 129,
+   "publication_number": "US-12504664-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "first planarization layer",
+     "support": "verbatim"
+    },
+    {
+     "term": "first groove corresponding to a first via",
+     "support": "verbatim"
+    },
+    {
+     "term": "flat portions level with the pixel electrode surface",
+     "support": "verbatim"
+    },
+    {
+     "term": "floating reflective patterns",
+     "support": "verbatim"
+    },
+    {
+     "term": "orthographic projection covering the gap between second pixel electrodes",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 1 (414 words) broadest; array-substrate layer-stack terms including floating reflective patterns appear verbatim and extensively."
+  },
+  {
+   "i": 130,
+   "publication_number": "US-12541017-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "channel impulse response (CIR) data",
+     "support": "verbatim"
+    },
+    {
+     "term": "power delay profile (PDP) results",
+     "support": "verbatim"
+    },
+    {
+     "term": "signal classification algorithm",
+     "support": "verbatim"
+    },
+    {
+     "term": "channel frequency response",
+     "support": "verbatim"
+    },
+    {
+     "term": "occupancy sensing results",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 1 (146 words) broadest; all UWB/CIR/PDP terms anchored verbatim, with MUSIC described as the signal classification algorithm."
+  },
+  {
+   "i": 131,
+   "publication_number": "US-12555281-B2",
+   "claim": 11,
+   "terms": [
+    {
+     "term": "digital canvas",
+     "support": "verbatim"
+    },
+    {
+     "term": "zero-position property",
+     "support": "verbatim"
+    },
+    {
+     "term": "data panel",
+     "support": "verbatim"
+    },
+    {
+     "term": "binding a visual property of a graphic object with a dataset",
+     "support": "verbatim"
+    },
+    {
+     "term": "merged zero-position property",
+     "support": "described"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Merged zero-position is described as zero-point/zero-position synchronization when combining data visualizations (FIGS. 8-9)."
+  },
+  {
+   "i": 132,
+   "publication_number": "US-12431804-B2",
+   "claim": 11,
+   "terms": [
+    {
+     "term": "buck-boost converter",
+     "support": "verbatim"
+    },
+    {
+     "term": "alternating input voltage",
+     "support": "verbatim"
+    },
+    {
+     "term": "third switch or diode connected in series",
+     "support": "verbatim"
+    },
+    {
+     "term": "inductor energized by the power supply",
+     "support": "synonym"
+    },
+    {
+     "term": "energy stored in inductor transferred to the capacitor",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Spec uses British spelling 'energised/energisation' for inductor energizing; all other terms verbatim."
+  },
+  {
+   "i": 133,
+   "publication_number": "US-12580566-B2",
+   "claim": 12,
+   "terms": [
+    {
+     "term": "single-conductor communications bus",
+     "support": "verbatim"
+    },
+    {
+     "term": "signal that rises fastest during a startup period",
+     "support": "verbatim"
+    },
+    {
+     "term": "storage capacitor",
+     "support": "verbatim"
+    },
+    {
+     "term": "input/output signal line",
+     "support": "verbatim"
+    },
+    {
+     "term": "selected logic state indicating pin coupling",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Shortest claim 12 is a genuine independent method claim; rise-time pin detection at startup is expressly described."
+  },
+  {
+   "i": 134,
+   "publication_number": "US-12555679-B2",
+   "claim": 20,
+   "terms": [
+    {
+     "term": "respiratory or surgical humidifier",
+     "support": "verbatim"
+    },
+    {
+     "term": "flow generator operatively connected to the humidifier",
+     "support": "verbatim"
+    },
+    {
+     "term": "log operational data",
+     "support": "verbatim"
+    },
+    {
+     "term": "cross-device logging (each device logs the other's operational data)",
+     "support": "described"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 15 (20 words) recites 'The method of 10' and is dependent, so broadest genuine independent is claim 20; all terms anchored."
+  },
+  {
+   "i": 135,
+   "publication_number": "US-12371056-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "candidate trajectories",
+     "support": "verbatim"
+    },
+    {
+     "term": "warm-start trajectory",
+     "support": "verbatim"
+    },
+    {
+     "term": "trajectory optimization",
+     "support": "verbatim"
+    },
+    {
+     "term": "computing features of a path",
+     "support": "described"
+    },
+    {
+     "term": "scores based on parameter values",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Exact phrase 'features of a path' absent, but features computed for candidate trajectories/paths (pathing module, scene features) is clearly described."
+  },
+  {
+   "i": 136,
+   "publication_number": "US-12532589-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "eyelet with through hole",
+     "support": "verbatim"
+    },
+    {
+     "term": "lead inserted inside the through hole",
+     "support": "verbatim"
+    },
+    {
+     "term": "insulating substrate with thermal conductivity lower than the lead",
+     "support": "verbatim"
+    },
+    {
+     "term": "conductive layer on inner wall extending to upper surface",
+     "support": "verbatim"
+    },
+    {
+     "term": "space above the end of the lead inside the through hole",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "All structural limitations of the header appear verbatim in the specification."
+  },
+  {
+   "i": 137,
+   "publication_number": "US-12602987-B1",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "belt connector with pair of mating members",
+     "support": "verbatim"
+    },
+    {
+     "term": "lock mechanism securing the mating members",
+     "support": "verbatim"
+    },
+    {
+     "term": "emergency actuator with activating/deactivated states continuing the emergency response",
+     "support": "verbatim"
+    },
+    {
+     "term": "terminate emergency response when lock mechanism is unlocked",
+     "support": "verbatim"
+    },
+    {
+     "term": "warning actuator extended/retracted relative to housing",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Only two independent claims; claim 1 chosen; all actuator, lock, and response-logic terms anchored."
+  },
+  {
+   "i": 138,
+   "publication_number": "US-12339109-B1",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "seating die with clearance cut",
+     "support": "verbatim"
+    },
+    {
+     "term": "die lock with clearance slot",
+     "support": "verbatim"
+    },
+    {
+     "term": "activation sleeve",
+     "support": "verbatim"
+    },
+    {
+     "term": "pivotal bullet pusher",
+     "support": "verbatim"
+    },
+    {
+     "term": "second indexing block with feed hole and cam surface",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Sole independent claim; every mechanical element (including feed tube and cam surface) appears in the description."
+  },
+  {
+   "i": 139,
+   "publication_number": "US-12547340-B2",
+   "claim": 11,
+   "terms": [
+    {
+     "term": "Backplane Management Controller (BMC) on a backplane",
+     "support": "verbatim"
+    },
+    {
+     "term": "use configuration option",
+     "support": "verbatim"
+    },
+    {
+     "term": "advertising a slot as a U.2 slot",
+     "support": "verbatim"
+    },
+    {
+     "term": "emulating a slot type for a storage unit type",
+     "support": "verbatim"
+    },
+    {
+     "term": "direct vs. indirect attachment of storage unit to processor",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "BMC, U.2 advertising/emulation, and use-configuration-option logic all extensively described."
+  },
+  {
+   "i": 140,
+   "publication_number": "US-12434230-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "microporous framework with micropores <= 2 nm",
+     "support": "verbatim"
+    },
+    {
+     "term": "mesopores ordered with cubic symmetry",
+     "support": "verbatim"
+    },
+    {
+     "term": "hafnium hydride moieties",
+     "support": "verbatim"
+    },
+    {
+     "term": "bridging oxygen atoms bonding Hf to framework silicon",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Sole independent claim; all compositional terms appear verbatim and repeatedly in the specification."
+  },
+  {
+   "i": 141,
+   "publication_number": "US-12592548-B1",
+   "claim": 20,
+   "terms": [
+    {
+     "term": "insulated metal substrate",
+     "support": "verbatim"
+    },
+    {
+     "term": "thermally conductive metal core layer",
+     "support": "verbatim"
+    },
+    {
+     "term": "laser diode emitters mounted perpendicular to first planar surface",
+     "support": "verbatim"
+    },
+    {
+     "term": "optics subsystem",
+     "support": "verbatim"
+    },
+    {
+     "term": "focal plane",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Shortest independent claim (method claim 20); every structural term appears verbatim throughout the specification (IMS 18x, emitters 79x, optics subsystem 8x in description)."
+  },
+  {
+   "i": 142,
+   "publication_number": "US-12587029-B2",
+   "claim": 10,
+   "terms": [
+    {
+     "term": "ground current detectors",
+     "support": "verbatim"
+    },
+    {
+     "term": "ground line configured independently for each system",
+     "support": "verbatim"
+    },
+    {
+     "term": "wiring resistance of the ground line",
+     "support": "verbatim"
+    },
+    {
+     "term": "ratio of the ground power of two systems",
+     "support": "verbatim"
+    },
+    {
+     "term": "power supply circuits cooperatively supplying power",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 10 (249 words) chosen over claim 1 (275); ground-power ratio diagnosis is described in the embodiments (2 description-only hits plus extensive ground power discussion, 35x total)."
+  },
+  {
+   "i": 143,
+   "publication_number": "US-12485532-B2",
+   "claim": 11,
+   "terms": [
+    {
+     "term": "commissioning device",
+     "support": "verbatim"
+    },
+    {
+     "term": "elongated clamping jaws above delivery table",
+     "support": "verbatim"
+    },
+    {
+     "term": "clamping jaw carriages on first and second guides",
+     "support": "verbatim"
+    },
+    {
+     "term": "clamping jaw drive unit",
+     "support": "verbatim"
+    },
+    {
+     "term": "storage surfaces for piece goods",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 11 is the shortest (135 words); all terms verbatim in the description (carriages 94x, guide apparatus 49x, drive unit and storage surfaces confirmed in description-only grep)."
+  },
+  {
+   "i": 144,
+   "publication_number": "US-12377582-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "respiratory protection masks with 98.5-99.5% predominant thermoplastic polymer",
+     "support": "verbatim"
+    },
+    {
+     "term": "0.05% to 1.5% PVDF in the form of nanofibers",
+     "support": "verbatim"
+    },
+    {
+     "term": "aliphatic polyamides with >8.5 carbons per nitrogen atom",
+     "support": "verbatim"
+    },
+    {
+     "term": "grinding masks into flakes",
+     "support": "verbatim"
+    },
+    {
+     "term": "granulating flakes into a masterbatch of granules",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Sole independent claim; description restates the full composition ranges and the grind/granulate/masterbatch process, including the >8.5 carbon-per-nitrogen definition of long-chain polyamides."
+  },
+  {
+   "i": 145,
+   "publication_number": "US-12573564-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "thermosetting silicone resin",
+     "support": "verbatim"
+    },
+    {
+     "term": "conductive resin layer >=2.5 um on electrode-forming body",
+     "support": "verbatim"
+    },
+    {
+     "term": "moisture permeation amount <=40.0 mg test protocol",
+     "support": "verbatim"
+    },
+    {
+     "term": "conductive resin covering the corner portion",
+     "support": "verbatim"
+    },
+    {
+     "term": "hydroxy group resin cured without a curing agent",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Sole independent claim (377 words); description-only greps hit every term including the moisture-permeation test (19x), corner portion (4x), and curing without a curing agent (1x verbatim)."
+  },
+  {
+   "i": 146,
+   "publication_number": "US-12464256-B2",
+   "claim": 5,
+   "terms": [
+    {
+     "term": "internal module generating a display image",
+     "support": "verbatim"
+    },
+    {
+     "term": "still image display mode",
+     "support": "verbatim"
+    },
+    {
+     "term": "moving image display mode",
+     "support": "verbatim"
+    },
+    {
+     "term": "abnormality occurs in the processor",
+     "support": "verbatim"
+    },
+    {
+     "term": "switch to moving image mode on abnormality during still image mode",
+     "support": "described"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 5 (151 words) is the broadest genuine independent claim; freeze/still-to-moving fallback behavior on CPU abnormality is described in the embodiments (still image mode 13x, abnormality 43x in description)."
+  },
+  {
+   "i": 147,
+   "publication_number": "US-12342044-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "electronic program guide",
+     "support": "verbatim"
+    },
+    {
+     "term": "patterns of browsing within the electronic program guide",
+     "support": "verbatim"
+    },
+    {
+     "term": "group of channels the user is more likely to return to",
+     "support": "verbatim"
+    },
+    {
+     "term": "presenting the group together, separately from other channels",
+     "support": "described"
+    },
+    {
+     "term": "automatically customize EPGs across multiple remote devices",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 1 (198 words) chosen over claim 19; the cross-device customization limitation is expressly supported ('automatically customized for the user across multiple devices' for display on remote devices)."
+  },
+  {
+   "i": 148,
+   "publication_number": "US-12491526-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "intermediate ring interposed between case and refill",
+     "support": "verbatim"
+    },
+    {
+     "term": "deformable projecting elements on radially inner face",
+     "support": "verbatim"
+    },
+    {
+     "term": "refill held by friction",
+     "support": "verbatim"
+    },
+    {
+     "term": "temporary joining mechanism",
+     "support": "verbatim"
+    },
+    {
+     "term": "pump dispenser system with pushbutton between dispensing and storage positions",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Sole independent claim; description-only greps confirm all terms (intermediate ring 9x, projecting elements 10x, friction 13x, temporary joining 5x, pushbutton 4x)."
+  },
+  {
+   "i": 149,
+   "publication_number": "US-12445067-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "stator winding",
+     "support": "verbatim"
+    },
+    {
+     "term": "rotor winding",
+     "support": "verbatim"
+    },
+    {
+     "term": "stator-side first half-bridge with two semiconductor components",
+     "support": "verbatim"
+    },
+    {
+     "term": "connection unit for coupling an energy source",
+     "support": "verbatim"
+    },
+    {
+     "term": "actuating circuit with third semiconductor component connected via nodes",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Sole independent claim; the node/half-bridge topology is heavily supported (semiconductor component 135x, node 59x, half-bridge 7x in description)."
+  },
+  {
+   "i": 150,
+   "publication_number": "US-12342644-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "photoelectric conversion layer between first and second electrodes",
+     "support": "verbatim"
+    },
+    {
+     "term": "penetrating electrode through the substrate",
+     "support": "verbatim"
+    },
+    {
+     "term": "first impurity region accumulating charges",
+     "support": "verbatim"
+    },
+    {
+     "term": "first-impurity-region-to-penetrating-electrode distance longer in plan view than second",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Sole independent claim; the plan-view distance relationship is restated verbatim in the summary and embodiments (penetrating electrode 107x, plan view 90x in description)."
+  },
+  {
+   "i": 151,
+   "publication_number": "US-12375175-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "coarse tracking liquid crystal",
+     "support": "verbatim"
+    },
+    {
+     "term": "fine tracking liquid crystal",
+     "support": "verbatim"
+    },
+    {
+     "term": "dichroic coupling system",
+     "support": "verbatim"
+    },
+    {
+     "term": "optical filter regions coated with antireflective film",
+     "support": "verbatim"
+    },
+    {
+     "term": "single-mode optical fibers",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Sole independent claim (490 words); every element including the spliced sub-liquid-crystal tracking architecture and beam shrinking system is described verbatim."
+  },
+  {
+   "i": 152,
+   "publication_number": "US-12592463-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "electrolyte storage unit",
+     "support": "verbatim"
+    },
+    {
+     "term": "supplementary electrolyte",
+     "support": "verbatim"
+    },
+    {
+     "term": "first body having a tubular structure with first holes",
+     "support": "verbatim"
+    },
+    {
+     "term": "sub-unit with sub-holes offset from the first holes",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Offset sub-hole/first-hole enclosed-space replenishment structure is described verbatim and in detail across multiple embodiments."
+  },
+  {
+   "i": 153,
+   "publication_number": "US-12395460-B2",
+   "claim": 9,
+   "terms": [
+    {
+     "term": "identity token",
+     "support": "verbatim"
+    },
+    {
+     "term": "digital token",
+     "support": "verbatim"
+    },
+    {
+     "term": "short-range wireless communications",
+     "support": "described"
+    },
+    {
+     "term": "wireless vehicle communication system",
+     "support": "described"
+    },
+    {
+     "term": "transaction processor",
+     "support": "described"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 9 broadest (167 words); claims were generalized in prosecution but each term maps to spec concepts: WiFi/Bluetooth/BLE proximity signaling, vehicle wireless transceiver beacon/communication component, and service-provider transaction processing services."
+  },
+  {
+   "i": 154,
+   "publication_number": "US-12352726-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "ion mobility tube",
+     "support": "verbatim"
+    },
+    {
+     "term": "gas chromatography apparatus",
+     "support": "verbatim"
+    },
+    {
+     "term": "pre-separated sample carrier gas",
+     "support": "verbatim"
+    },
+    {
+     "term": "first three-way valve",
+     "support": "verbatim"
+    },
+    {
+     "term": "sample injection gas path module (main/first branch/second branch)",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Sole independent claim; dual-mode IMS/GC branch plumbing with the three-way valve is described verbatim."
+  },
+  {
+   "i": 155,
+   "publication_number": "US-12432442-B2",
+   "claim": 17,
+   "terms": [
+    {
+     "term": "in-focus degrees",
+     "support": "verbatim"
+    },
+    {
+     "term": "focus detecting areas",
+     "support": "verbatim"
+    },
+    {
+     "term": "manual focus operation",
+     "support": "verbatim"
+    },
+    {
+     "term": "offset amount subtracted from focus detection result",
+     "support": "verbatim"
+    },
+    {
+     "term": "superimpose and display display items",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 17 (method, 109 words) broadest; focus-assisting-frame display and offset subtraction are described verbatim (spec also uses 'focus detection area' variant)."
+  },
+  {
+   "i": 156,
+   "publication_number": "US-12417286-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "threat analysis platform",
+     "support": "verbatim"
+    },
+    {
+     "term": "plurality of analysis engines",
+     "support": "verbatim"
+    },
+    {
+     "term": "rule set identifying patterns of object types",
+     "support": "verbatim"
+    },
+    {
+     "term": "risk scores associated with artifacts",
+     "support": "verbatim"
+    },
+    {
+     "term": "Uniform Resource Locator or file object",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Three near-identical independent claims (method/device/CRM); claim 1 shortest; all attack-chain-following elements appear verbatim throughout the spec."
+  },
+  {
+   "i": 157,
+   "publication_number": "US-12412951-B2",
+   "claim": 12,
+   "terms": [
+    {
+     "term": "thermal insulation material",
+     "support": "verbatim"
+    },
+    {
+     "term": "auxiliary member regulating degree of contraction",
+     "support": "verbatim"
+    },
+    {
+     "term": "density ratio of 0.50 to 6.0",
+     "support": "verbatim"
+    },
+    {
+     "term": "positioned along sides or at four corners of the rectangle",
+     "support": "verbatim"
+    },
+    {
+     "term": "deforms in response to contraction of the single batteries",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 12 (assembled battery, 161 words) broadest; the numeric density-ratio range and corner/side placement geometries are recited verbatim in the description."
+  },
+  {
+   "i": 158,
+   "publication_number": "US-12474456-B2",
+   "claim": 12,
+   "terms": [
+    {
+     "term": "guard-band between driving frequencies",
+     "support": "verbatim"
+    },
+    {
+     "term": "driving frequency per ultrasonic sensor",
+     "support": "verbatim"
+    },
+    {
+     "term": "bandpass filter with preset frequency bandwidth",
+     "support": "verbatim"
+    },
+    {
+     "term": "cutoff frequency",
+     "support": "verbatim"
+    },
+    {
+     "term": "compensating a sensitivity of reflected ultrasonic waves",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 12 (method, 176 words) broadest; guard-band sizing from filter characteristics and sensitivity compensation are described verbatim."
+  },
+  {
+   "i": 159,
+   "publication_number": "US-12466127-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "fusing agent",
+     "support": "verbatim"
+    },
+    {
+     "term": "electromagnetic radiation absorber",
+     "support": "verbatim"
+    },
+    {
+     "term": "aqueous vehicle",
+     "support": "verbatim"
+    },
+    {
+     "term": "surface treating agent",
+     "support": "verbatim"
+    },
+    {
+     "term": "benzyl alcohol dissolved in the aqueous vehicle",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Verified claim 1 (44 words) is a genuine standalone kit claim, not a parsing artifact; all composition components are described verbatim and extensively."
+  },
+  {
+   "i": 160,
+   "publication_number": "US-12445295-B2",
+   "claim": 1,
+   "terms": [
+    {
+     "term": "flow signature",
+     "support": "verbatim"
+    },
+    {
+     "term": "expected runtime flow signature",
+     "support": "verbatim"
+    },
+    {
+     "term": "QoS processing priority (first/second)",
+     "support": "verbatim"
+    },
+    {
+     "term": "in-vehicle application service",
+     "support": "verbatim"
+    },
+    {
+     "term": "promote priority / drop lower-priority sessions",
+     "support": "verbatim"
+    }
+   ],
+   "verdict": "all_supported",
+   "unsupported_term": null,
+   "note": "Claim 1 (228 words) marginally broader than method claim 13; dynamic-signature QoS promote/drop scheme is described verbatim including the DoS filtering rationale."
+  }
+ ],
+ "tallies": {
+  "all_supported": 40,
+  "term_unsupported": 0,
+  "unclear": 0
+ }
+}

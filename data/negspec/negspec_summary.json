@@ -1,0 +1,30 @@
+{
+  "population": {
+    "clean_negative_flagged": 1854,
+    "t1_explicit_support": 836,
+    "t2_term_present_no_explicit": 621,
+    "t3_term_absent": 397
+  },
+  "t2_full_adjudication": {
+    "supported": 250,
+    "unsupported_risk": 368,
+    "unclear": 3
+  },
+  "t1_audit_n80": {
+    "confirmed_support": 72,
+    "false_support": 6,
+    "unclear": 2
+  },
+  "t3_audit_n80": {
+    "confirmed_silence": 5,
+    "synonym_present": 75,
+    "residual_affirmative_only_noted": 4
+  },
+  "final": {
+    "named_unsupported_patents": 368,
+    "pct_of_corpus": 0.156,
+    "estimated_additional_t3": 25,
+    "estimated_additional_t1": 37,
+    "presence_rate_pct": 0.834
+  }
+}

@@ -1,0 +1,46 @@
+company,sector,n,pct_flat311,pct_area_p90,pct_area_p95
+(market baseline),Other / Market baseline,177801,13.61,12.29,6.23
+Samsung,Semiconductors/Hardware,8697,5.06,6.32,2.63
+Consumer electronics giant,Consumer Electronics,3560,6.94,7.28,3.12
+Qualcomm,Semiconductors/Hardware,3441,1.31,1.34,0.41
+TSMC,Semiconductors/Hardware,3291,1.49,3.07,1.03
+Telecom conglomerate,Telecom/Networking,2932,8.8,9.04,3.21
+Imaging conglomerate,Consumer Electronics,2617,12.53,11.96,6.19
+Global automaker,Automotive,2313,13.71,14.05,6.14
+Apple,Software/Internet,2154,4.36,3.9,1.67
+Enterprise computing giant,Software/Internet,2132,9.57,7.22,2.81
+Korean automaker,Automotive,1817,6.66,6.71,2.7
+Intel,Semiconductors/Hardware,1764,2.15,2.55,0.68
+Microsoft,Software/Internet,1514,8.26,6.61,2.44
+Google,Software/Internet,1476,9.89,8.4,3.59
+Sony,Consumer Electronics,1431,4.05,4.54,2.1
+Telecom equipment maker,Telecom/Networking,1257,2.94,3.26,1.35
+Micron,Semiconductors/Hardware,1216,2.06,2.71,1.07
+Amazon,Software/Internet,1158,6.04,4.15,1.55
+Japanese electronics maker,Consumer Electronics,1150,11.22,11.48,5.65
+Network infrastructure maker,Telecom/Networking,1006,12.03,11.93,7.16
+Global automaker,Automotive,912,12.28,12.17,4.82
+Cisco,Telecom/Networking,898,3.12,2.78,0.67
+Auto supplier,Automotive,889,12.82,11.14,4.95
+Consumer bank,Fintech/Financial,828,12.32,6.16,3.02
+Global automaker,Automotive,818,10.27,10.02,5.01
+SK Hynix,Semiconductors/Hardware,787,1.27,1.91,0.51
+Ford,Automotive,759,1.19,0.92,0.26
+Major U.S. bank,Fintech/Financial,678,34.51,26.84,14.01
+Texas Instruments,Semiconductors/Hardware,655,1.83,1.68,0.15
+Applied Materials,Semiconductors/Hardware,625,2.72,4.16,1.44
+Nvidia,Semiconductors/Hardware,608,0.99,0.49,0.0
+Network equipment maker,Telecom/Networking,606,8.58,8.58,3.47
+Enterprise software giant,Software/Internet,575,18.78,16.0,6.26
+Social media company,Software/Internet,497,10.06,7.04,2.82
+Enterprise software maker,Software/Internet,415,12.77,8.43,3.37
+Meta,Software/Internet,365,1.1,0.55,0.0
+Boston Scientific,Medical Devices,337,3.56,1.19,0.89
+Medical device giant,Medical Devices,317,7.89,3.15,1.58
+Surgical robotics maker,Medical Devices,258,3.49,2.71,0.78
+Wall Street bank,Fintech/Financial,223,26.91,19.28,9.87
+Orthopedic device maker,Medical Devices,201,4.48,2.49,1.49
+Global payments network,Fintech/Financial,185,34.59,17.3,9.19
+Payments processor,Fintech/Financial,156,12.18,3.85,1.92
+Payments network,Fintech/Financial,146,27.4,13.7,6.85
+Diagnostics maker,Medical Devices,112,16.96,15.18,8.04

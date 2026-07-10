@@ -1,0 +1,90 @@
+{
+ "description": "Scaled 1,000-per-property samples (Claude Sonnet 5 first pass) pooled with original Claude Opus 4.8 samples; term-support candidate hits adversarially re-audited by Claude Fable 5.",
+ "divided_infringement": {
+  "opus_round": {
+   "n": 500,
+   "clear": 8,
+   "borderline": 12
+  },
+  "sonnet_round": {
+   "n": 1000,
+   "clear": 11,
+   "borderline": 21
+  },
+  "pooled": {
+   "n": 1500,
+   "clear": 19,
+   "borderline": 33,
+   "clear_rate": 0.01267,
+   "wilson_95ci": [
+    0.0081,
+    0.0197
+   ]
+  }
+ },
+ "whereby_precision": {
+  "opus_harsher_pass": {
+   "n": 120,
+   "true_share": 0.59
+  },
+  "sonnet_round": {
+   "n": 1000,
+   "true": 622,
+   "defensible": 38,
+   "false_positive": 340,
+   "true_share": 0.622
+  },
+  "note": "Census correction keeps 0.59 as conservative floor; replication measured 0.622."
+ },
+ "unsupported_claim_terms": {
+  "opus_round": {
+   "n": 160,
+   "unsupported": 1,
+   "supported": 157,
+   "unclear": 2
+  },
+  "sonnet_round": {
+   "n": 1000,
+   "first_pass_candidates": 19,
+   "confirmed_after_adversarial_audit": 6,
+   "refuted": 13
+  },
+  "pooled": {
+   "decided_n": 1158,
+   "unsupported": 7,
+   "rate": 0.00604,
+   "wilson_95ci": [
+    0.0029,
+    0.0124
+   ]
+  },
+  "confirmed_patents": [
+   "US-12340147-B1",
+   "US-12475771-B2",
+   "US-12473940-B2",
+   "US-12319464-B2",
+   "US-12599032-B2",
+   "US-12451319-B2"
+  ]
+ },
+ "wherein_result_screen": {
+  "description": "Result-shaped wherein constructions (wherein ... is achieved/results in/thereby) screened corpus-wide; adjudicated on 100 hash-drawn hits in two passes; retired.",
+  "presence": {
+   "patents": 2401,
+   "pct": 1.02
+  },
+  "pass_1": {
+   "true": 5,
+   "defensible": 12,
+   "false_positive": 83
+  },
+  "pass_2": {
+   "true": 6,
+   "defensible": 12,
+   "false_positive": 82
+  },
+  "harsher_precision": 0.05,
+  "implied_verified_rate_pct": 0.05,
+  "disposition": "retired \u2014 below publishable precision; whereby figure stands as floor for the no-weight-clause property"
+ }
+}

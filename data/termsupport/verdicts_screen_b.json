@@ -1,0 +1,435 @@
+{
+  "half": "b",
+  "items": [
+    {
+      "publication_number": "US-12430023-B2",
+      "missing_words": [
+        "scenario"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary noun; drafting vocabulary."
+    },
+    {
+      "publication_number": "US-12575762-B2",
+      "missing_words": [
+        "surrounds"
+      ],
+      "verdict": "generic",
+      "rationale": "Spatial drafting verb."
+    },
+    {
+      "publication_number": "US-12607177-B2",
+      "missing_words": [
+        "execute"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary functional verb."
+    },
+    {
+      "publication_number": "US-12422822-B2",
+      "missing_words": [
+        "validity"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary/legal drafting noun."
+    },
+    {
+      "publication_number": "US-12472296-B2",
+      "missing_words": [
+        "crossflow"
+      ],
+      "verdict": "substantive_supported",
+      "rationale": "Fluid-dynamics term of art. Spec uses hyphenated 'cross-flow' 34x; screen failed to normalize hyphenation."
+    },
+    {
+      "publication_number": "US-12478941-B2",
+      "missing_words": [
+        "separately"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary adverb."
+    },
+    {
+      "publication_number": "US-12368249-B2",
+      "missing_words": [
+        "actuator"
+      ],
+      "verdict": "substantive_supported",
+      "rationale": "Claim recites 'spring actuator openings'. Spec describes the same concept via plunger 150/350 that pushes the spring member through openings in the housing; actuation function fully anchored in other words."
+    },
+    {
+      "publication_number": "US-12330806-B2",
+      "missing_words": [
+        "data",
+        "onboard",
+        "storing"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary computing/spatial vocabulary."
+    },
+    {
+      "publication_number": "US-12475037-B2",
+      "missing_words": [
+        "supplied"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary functional verb."
+    },
+    {
+      "publication_number": "US-12579445-B2",
+      "missing_words": [
+        "scheduling"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary functional gerund."
+    },
+    {
+      "publication_number": "US-12556487-B2",
+      "missing_words": [
+        "expiring",
+        "repeating"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary functional verbs."
+    },
+    {
+      "publication_number": "US-12547337-B2",
+      "missing_words": [
+        "dividing"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary functional verb."
+    },
+    {
+      "publication_number": "US-12601814-B2",
+      "missing_words": [
+        "localized"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary adjective."
+    },
+    {
+      "publication_number": "US-12444889-B2",
+      "missing_words": [
+        "board",
+        "circuit",
+        "printed"
+      ],
+      "verdict": "substantive_supported",
+      "rationale": "Claim recites 'printed circuit board (PCB)'. Spec uses the acronym 'PCB' 9x for the same component; screen failed to expand the acronym."
+    },
+    {
+      "publication_number": "US-12590674-B2",
+      "missing_words": [
+        "exerting"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary functional verb."
+    },
+    {
+      "publication_number": "US-12487942-B2",
+      "missing_words": [
+        "checks",
+        "existing"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary verbs/adjectives."
+    },
+    {
+      "publication_number": "US-12416368-B2",
+      "missing_words": [
+        "parabolic",
+        "touches"
+      ],
+      "verdict": "substantive_supported",
+      "rationale": "Check-valve radial ribs. Spec discloses 'funnel shape of radial ribs (22g-22i)' with saw-tooth recesses and ribs limiting/supporting the blade closing position; claim's 'funnel or parabolic' alternative and 'touches' contact function are anchored in other words (funnel disclosed literally)."
+    },
+    {
+      "publication_number": "US-12360795-B2",
+      "missing_words": [
+        "read"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary verb."
+    },
+    {
+      "publication_number": "US-12429954-B2",
+      "missing_words": [
+        "semi"
+      ],
+      "verdict": "generic",
+      "rationale": "Prefix fragment from tokenization of a hyphenated word."
+    },
+    {
+      "publication_number": "US-12497109-B2",
+      "missing_words": [
+        "liquid"
+      ],
+      "verdict": "substantive_supported",
+      "rationale": "Vehicle shroud. Spec extensively describes water (18x), rain (14x), and fluid (55x) management -- the liquid concept is anchored via species/synonyms."
+    },
+    {
+      "publication_number": "US-12379903-B2",
+      "missing_words": [
+        "definition"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary noun."
+    },
+    {
+      "publication_number": "US-12497127-B2",
+      "missing_words": [
+        "linearly"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary adverb."
+    },
+    {
+      "publication_number": "US-12474212-B2",
+      "missing_words": [
+        "newtons"
+      ],
+      "verdict": "substantive_supported",
+      "rationale": "Claim: 'yield force of at least 140 Newtons (N)'. Spec states 'yield force of at least 140 N' -- identical limitation using the unit abbreviation; screen failed to map 'N' to 'Newtons'."
+    },
+    {
+      "publication_number": "US-12522450-B2",
+      "missing_words": [
+        "feed",
+        "much"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary vocabulary."
+    },
+    {
+      "publication_number": "US-12595781-B1",
+      "missing_words": [
+        "cell",
+        "inclined",
+        "instability",
+        "measured",
+        "rear-most"
+      ],
+      "verdict": "substantive_supported",
+      "rationale": "Wind-turbine blade. 'inclined to instability' and 'measured from the leading edge' are generic phrasal usage; the 'rear-most cell' stability concept is anchored: spec describes an I-beam wall installed near the trailing edge (58-90% chord region) to prevent curling/bending of walls and skin during extrusion."
+    },
+    {
+      "publication_number": "US-12566421-B2",
+      "missing_words": [
+        "negatively"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary adverb."
+    },
+    {
+      "publication_number": "US-12521755-B2",
+      "missing_words": [
+        "loader",
+        "spray"
+      ],
+      "verdict": "substantive_supported",
+      "rationale": "Coated-film apparatus. Spec describes unwinding unit UW / winding unit WD corresponding to claim's unloader/loader, and nozzle 31a discharging heated dry air into the drying chamber corresponding to 'spray onto the base material from the nozzle'."
+    },
+    {
+      "publication_number": "US-12335134-B2",
+      "missing_words": [
+        "delivered",
+        "forward"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary functional/spatial vocabulary."
+    },
+    {
+      "publication_number": "US-12491807-B2",
+      "missing_words": [
+        "imaginary",
+        "line"
+      ],
+      "verdict": "generic",
+      "rationale": "Standard geometric drafting language ('imaginary line')."
+    },
+    {
+      "publication_number": "US-12487640-B2",
+      "missing_words": [
+        "concealing"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary verb."
+    },
+    {
+      "publication_number": "US-12560254-B2",
+      "missing_words": [
+        "recessed"
+      ],
+      "verdict": "generic",
+      "rationale": "Common spatial/mechanical drafting adjective."
+    },
+    {
+      "publication_number": "US-12391182-B2",
+      "missing_words": [
+        "ascertaining"
+      ],
+      "verdict": "generic",
+      "rationale": "Drafting verb (method-step boilerplate)."
+    },
+    {
+      "publication_number": "US-12542883-B2",
+      "missing_words": [
+        "equation"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary noun."
+    },
+    {
+      "publication_number": "US-12332135-B2",
+      "missing_words": [
+        "degrees",
+        "traversing"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary measurement/motion vocabulary."
+    },
+    {
+      "publication_number": "US-12373756-B2",
+      "missing_words": [
+        "dictating"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary verb."
+    },
+    {
+      "publication_number": "US-12535311-B2",
+      "missing_words": [
+        "merely"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary adverb."
+    },
+    {
+      "publication_number": "US-12468492-B2",
+      "missing_words": [
+        "matched"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary verb/adjective."
+    },
+    {
+      "publication_number": "US-12466563-B2",
+      "missing_words": [
+        "disengaging"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary mechanical drafting verb."
+    },
+    {
+      "publication_number": "US-12446356-B2",
+      "missing_words": [
+        "discontinuities",
+        "spatially"
+      ],
+      "verdict": "substantive_unsupported",
+      "rationale": "Display transfer structure. 'spatially spaced apart' is anchored ('spaced apart' in spec), but the limitation 'the metal layer includes discontinuities to expose side surfaces at the discontinuities within the plurality of holes' has no textual anchor: spec never describes the metal layer 124 as discontinuous, never mentions exposed side surfaces of the metal layer, and never states non-overlap with the micro LEDs. Support is at best implicit from the process description (metal formed on upper surface after holes) or drawings. Genuine WD-risk flag; likely prosecution-added language."
+    },
+    {
+      "publication_number": "US-12575033-B2",
+      "missing_words": [
+        "heater"
+      ],
+      "verdict": "substantive_supported",
+      "rationale": "Spec describes the same element as a 'heating module' (18x 'heating'); claim uses 'heater'. Morphology matcher missed heater/heating family."
+    },
+    {
+      "publication_number": "US-12335067-B2",
+      "missing_words": [
+        "basis"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary noun."
+    },
+    {
+      "publication_number": "US-12371040-B2",
+      "missing_words": [
+        "baseline",
+        "twenty-four"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary noun and spelled-out numeral."
+    },
+    {
+      "publication_number": "US-12546489-B2",
+      "missing_words": [
+        "align",
+        "produced",
+        "thevapor",
+        "vapor"
+      ],
+      "verdict": "substantive_supported",
+      "rationale": "Humidifier air conditioner. Spec description actually contains 'vapor' 4x -- screen false positive; 'thevapor' is an OCR/token-concatenation artifact in the claim text; 'align'/'produced' generic."
+    },
+    {
+      "publication_number": "US-12544971-B2",
+      "missing_words": [
+        "acting"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary verb."
+    },
+    {
+      "publication_number": "US-12434658-B1",
+      "missing_words": [
+        "boundary"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary noun."
+    },
+    {
+      "publication_number": "US-12531413-B2",
+      "missing_words": [
+        "accepts"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary verb."
+    },
+    {
+      "publication_number": "US-12473961-B2",
+      "missing_words": [
+        "allowing"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary functional verb."
+    },
+    {
+      "publication_number": "US-12598098-B2",
+      "missing_words": [
+        "fewer"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary comparative."
+    },
+    {
+      "publication_number": "US-12517144-B2",
+      "missing_words": [
+        "suffering"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary verb."
+    },
+    {
+      "publication_number": "US-12493747-B2",
+      "missing_words": [
+        "deriving",
+        "discrete",
+        "encoded",
+        "interest",
+        "routine"
+      ],
+      "verdict": "generic",
+      "rationale": "Ordinary computing/drafting vocabulary (region of interest, discrete values, encoded data, routine, deriving)."
+    }
+  ],
+  "tallies": {
+    "generic": 39,
+    "substantive_supported": 10,
+    "substantive_unsupported": 1
+  }
+}

@@ -1,0 +1,22 @@
+[
+ {
+  "publication_number": "US-12319464-B2",
+  "term": "compound bevel"
+ },
+ {
+  "publication_number": "US-12599032-B2",
+  "term": "electrode having a U-shape (capacitor electrode shape recited in claim 1 is not described anywhere in the spec; only the unrelated gate electrode is described as U-shaped)"
+ },
+ {
+  "publication_number": "US-12442862-B2",
+  "term": "multiplexer (claimed comparator/AND-circuit/multiplexer/filter wiring topology is never described in the spec body text; \"multiplexer\" appears only once, in the reference-numeral glossary, with no supporting narrative)"
+ },
+ {
+  "publication_number": "US-12433769-B2",
+  "term": "in-situ relocation plan / interbody access space"
+ },
+ {
+  "publication_number": "US-12537967-B2",
+  "term": "de-normalization to recover 32-bit floating point data from 10-bit integer data"
+ }
+]

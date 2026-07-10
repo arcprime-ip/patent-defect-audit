@@ -1,0 +1,129 @@
+{
+  "credibility_gate": {
+    "sample_n_per_detector": 100,
+    "detectors": {
+      "closed": {
+        "true": 16,
+        "defensible": 33,
+        "false_positive": 51
+      },
+      "ipxl": {
+        "true": 0,
+        "defensible": 2,
+        "false_positive": 98
+      },
+      "negative": {
+        "true": 62,
+        "defensible": 31,
+        "false_positive": 7
+      },
+      "exemplary": {
+        "true": 34,
+        "defensible": 2,
+        "false_positive": 64
+      },
+      "whereby": {
+        "true": 53,
+        "defensible": 26,
+        "false_positive": 21
+      },
+      "adapted": {
+        "true": 13,
+        "defensible": 63,
+        "false_positive": 24
+      },
+      "brand": {
+        "true": 17,
+        "defensible": 9,
+        "false_positive": 74
+      }
+    },
+    "pass2_per_item": {
+      "closed": {
+        "true": 24,
+        "defensible": 25,
+        "false_positive": 51
+      },
+      "ipxl": {
+        "true": 0,
+        "defensible": 4,
+        "false_positive": 96
+      },
+      "negative": {
+        "true": 49,
+        "defensible": 32,
+        "false_positive": 19
+      },
+      "exemplary": {
+        "true": 35,
+        "defensible": 1,
+        "false_positive": 64
+      },
+      "whereby": {
+        "true": 45,
+        "defensible": 14,
+        "false_positive": 41
+      },
+      "adapted": {
+        "true": 2,
+        "defensible": 47,
+        "false_positive": 51
+      },
+      "brand": {
+        "true": 14,
+        "defensible": 16,
+        "false_positive": 70
+      }
+    },
+    "note": "Two independent adjudication passes (both claude-opus-4-8). Pass 1: prose adjudication with tallies. Pass 2: per-item verdicts (data/samples/verdicts_*.json). Published floors use the HARSHER of the two passes per detector: strict-true tier for hard-error flags (negative, closed, brand), true+defensible tier for construction-risk flags (whereby, adapted)."
+  },
+  "raw_patent_rates_pct": {
+    "long_gt150": 61.95,
+    "long_200_311": 26.61,
+    "long_gt311": 12.02,
+    "long_gt380": 6.05,
+    "negative": 0.885,
+    "negative_clean": 0.834,
+    "whereby": 1.08,
+    "adapted": 2.29,
+    "exemplary_raw": 0.56,
+    "exemplary_refined": 0.29,
+    "closed": 0.163,
+    "closed_clean": 0.126,
+    "brand": 0.022,
+    "ipxl": 1.17,
+    "brand_note": "independent claims only, matching adjudicated population"
+  },
+  "broadest_claim_percentiles_words": {
+    "p25": 126,
+    "p50": 174,
+    "p75": 242,
+    "p90": 329,
+    "p95": 400,
+    "p99": 602
+  },
+  "corpus": {
+    "n_total": 235577,
+    "n_clean": 226930,
+    "named_companies": 44,
+    "window": "2025-06-01..2026-04-21"
+  },
+  "divided_infringement": {
+    "sample_basis": "independent method claims (random)",
+    "n": 500,
+    "yes_clear": 8,
+    "possible": 12,
+    "no": 480,
+    "method_claim_patent_prevalence_pct": 49.6,
+    "indep_method_claims_total": 147530
+  },
+  "floors_min_rule_pct": {
+    "negative": 0.41,
+    "whereby": 0.64,
+    "adapted": 1.12,
+    "closed": 0.02,
+    "brand": 0.003,
+    "exemplary": 0.1,
+    "headline_floor": 13.8
+  }
+}

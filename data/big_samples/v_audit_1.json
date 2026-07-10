@@ -1,0 +1,39 @@
+{
+  "batch": "1",
+  "items": [
+    {
+      "publication_number": "US-12429911-B2",
+      "term": "curved battery",
+      "verdict": "refuted",
+      "rationale": "The concept is present as a synonym/clear description: the spec of this ring-shaped wearable (WCD) states \"The battery can be a thin, flexible lithium ceramic chemistry battery. In another example, the battery can be a circular formed lithium polymer or lithium ion battery\" (detailed description, battery paragraph) — a circular-formed/flexible battery in a ring housing is a curved battery."
+    },
+    {
+      "publication_number": "US-12340147-B1",
+      "term": "subset of application functionality permitted to be utilized in association with the user profile",
+      "verdict": "confirmed",
+      "rationale": "Genuinely absent: the words \"subset\", \"functionality\", \"permit\", and \"restrict\" never appear in the description; user-profile metrics (demographics, purchases, browsing history) are described only as inputs for selecting personalized content/ads, and the sole permission passage (companion-app authorization of a single voice command) is not a profile-determined subset of permitted application functionality."
+    },
+    {
+      "publication_number": "US-12475771-B2",
+      "term": "HVAC system being non-operational (as the characterization of \"user absences\")",
+      "verdict": "confirmed",
+      "rationale": "Genuinely absent: the description mentions suppressing alerts \"during user absences\" (e.g., vacation) but contains no occurrence of HVAC, heating, ventilation, air-conditioning, thermostat, furnace, or climate, and never characterizes absence by any system being non-operational."
+    },
+    {
+      "publication_number": "US-12473940-B2",
+      "term": "bellows biasing the lock pin to the locked position",
+      "verdict": "confirmed",
+      "rationale": "Genuinely absent: the bellow's only described function is dust sealing (\"The bellow protects the spring-loaded lock pin from external dust on the side in which it is disposed\"); the spec attributes the pin's return force to it being \"spring-loaded\", never to the bellows, and the words \"bias\"/\"biasing\" and \"locked position\" do not appear in the description."
+    },
+    {
+      "publication_number": "US-12386613-B2",
+      "term": "triggering command",
+      "verdict": "refuted",
+      "rationale": "The concept is present as a paraphrase: the spec describes users \"activating AI code completion and generation by pressing a certain key combination on the keyboard\" after typing the natural language input, and \"natural language input 250 which activates a reconfiguration of API server 291\" — a user command that triggers processing alongside the NL input."
+    }
+  ],
+  "tallies": {
+    "confirmed": 3,
+    "refuted": 2
+  }
+}

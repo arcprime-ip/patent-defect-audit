@@ -39,7 +39,9 @@ A patent's independent claims are the stand-alone sentences that define its broa
 
 We also tested four other defect categories that did not survive false-positive review; the methodology section describes them, and their samples and verdicts ship with the study's data files.
 
-**What the flags do not measure.** Everything in this study is read off the claim text. The test that decides what a patent is worth happens somewhere else: against a competitor's product, element by element. A clean claim that no shipping product practices protects nothing, and a flagged claim that a rival practices anyway can carry a licensing program. We did not run that test; coverage is a claim-by-product mapping, and it is a different study. The flags say whether a claim is ready for enforcement, not whether there is anything to enforce it against.
+**What the flags do not measure.** Every flag in this study comes from reading the patent's own text. The test that decides what a patent is actually worth is a different one: does a real product practice the claim, element by element? We did not run that test. A cleanly drafted claim that no product practices protects nothing, and a flagged claim that a competitor practices anyway can still carry a licensing program. Mapping claims to products is its own study. These flags say whether a claim is ready for enforcement, not whether there is anything to enforce it against.
+
+One flag also understates its own defect. Written-description support is a gradient: a claim term can be described thoroughly, described thinly, or not described at all. The unsupported-claim-term flag counts only the far end, a substantive term that appears nowhere in the specification. Terms that are merely under-described are bad practice too, but they involve judgment calls we did not attempt at scale, so they are not counted. On that flag, our number is a floor.
 
 ---
 
